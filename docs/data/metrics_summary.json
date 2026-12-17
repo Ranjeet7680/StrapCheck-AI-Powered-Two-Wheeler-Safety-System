@@ -1,0 +1,9 @@
+{
+  "total_eval_samples": 1200,
+  "precision_fastened": 0.9865,
+  "recall_fastened": 0.8311,
+  "f1_fastened": 0.9022,
+  "false_acceptance_rate_unfastened": 0.0184,
+  "mean_latency_ms": 24.64,
+  "note": "Synthetic/prototype benchmark evaluation metrics; not real-world clinical validation."
+}

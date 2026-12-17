@@ -1,0 +1,1201 @@
+sample_id,rider_group_id,lighting,helmet_type,y_true,y_pred,latency_ms,dataset_note
+SC-0001,rider_001,overcast,full_face,Strap appears fastened,Strap appears fastened,27.18,synthetic_prototype_benchmark
+SC-0002,rider_001,low_light,full_face,Strap not visible,Strap not visible,27.52,synthetic_prototype_benchmark
+SC-0003,rider_001,overcast,open_face,Verification uncertain,Verification uncertain,21.92,synthetic_prototype_benchmark
+SC-0004,rider_001,daylight,full_face,Strap appears unfastened,Strap appears unfastened,22.5,synthetic_prototype_benchmark
+SC-0005,rider_001,indoor,full_face,Strap appears fastened,Strap appears fastened,32.16,synthetic_prototype_benchmark
+SC-0006,rider_001,overcast,full_face,Strap appears fastened,Strap appears fastened,19.59,synthetic_prototype_benchmark
+SC-0007,rider_002,indoor,open_face,Strap not visible,Strap not visible,29.28,synthetic_prototype_benchmark
+SC-0008,rider_002,overcast,half_shell,Strap appears unfastened,Strap appears unfastened,26.63,synthetic_prototype_benchmark
+SC-0009,rider_002,daylight,open_face,Strap appears fastened,Strap appears fastened,30.57,synthetic_prototype_benchmark
+SC-0010,rider_002,daylight,open_face,Strap appears unfastened,Strap appears unfastened,35.25,synthetic_prototype_benchmark
+SC-0011,rider_002,overcast,full_face,Strap appears fastened,Strap appears fastened,21.71,synthetic_prototype_benchmark
+SC-0012,rider_002,daylight,full_face,Strap appears unfastened,Strap appears unfastened,25.69,synthetic_prototype_benchmark
+SC-0013,rider_003,overcast,full_face,Strap appears fastened,Strap appears fastened,20.36,synthetic_prototype_benchmark
+SC-0014,rider_003,daylight,open_face,Strap appears fastened,Strap appears fastened,29.93,synthetic_prototype_benchmark
+SC-0015,rider_003,indoor,half_shell,Strap appears fastened,Strap appears fastened,17.19,synthetic_prototype_benchmark
+SC-0016,rider_003,low_light,full_face,Strap appears fastened,Verification uncertain,26.41,synthetic_prototype_benchmark
+SC-0017,rider_003,overcast,full_face,Strap appears unfastened,Strap appears unfastened,30.92,synthetic_prototype_benchmark
+SC-0018,rider_003,overcast,open_face,Strap appears unfastened,Verification uncertain,26.46,synthetic_prototype_benchmark
+SC-0019,rider_004,low_light,open_face,Strap appears fastened,Strap appears fastened,27.34,synthetic_prototype_benchmark
+SC-0020,rider_004,daylight,open_face,Verification uncertain,Verification uncertain,24.99,synthetic_prototype_benchmark
+SC-0021,rider_004,daylight,open_face,Strap appears unfastened,Strap appears unfastened,20.1,synthetic_prototype_benchmark
+SC-0022,rider_004,overcast,full_face,Strap not visible,Strap not visible,30.37,synthetic_prototype_benchmark
+SC-0023,rider_004,daylight,full_face,Strap appears unfastened,Strap appears unfastened,29.32,synthetic_prototype_benchmark
+SC-0024,rider_004,daylight,full_face,Strap appears unfastened,Strap appears unfastened,24.39,synthetic_prototype_benchmark
+SC-0025,rider_005,daylight,full_face,Strap appears fastened,Strap appears fastened,26.44,synthetic_prototype_benchmark
+SC-0026,rider_005,overcast,open_face,Strap not visible,Verification uncertain,27.53,synthetic_prototype_benchmark
+SC-0027,rider_005,low_light,full_face,Strap not visible,Strap not visible,15.94,synthetic_prototype_benchmark
+SC-0028,rider_005,indoor,open_face,Strap appears fastened,Strap appears fastened,33.35,synthetic_prototype_benchmark
+SC-0029,rider_005,low_light,full_face,Strap appears fastened,Verification uncertain,30.87,synthetic_prototype_benchmark
+SC-0030,rider_005,daylight,half_shell,Strap appears fastened,Strap appears fastened,31.02,synthetic_prototype_benchmark
+SC-0031,rider_006,indoor,full_face,Strap appears fastened,Strap appears fastened,19.9,synthetic_prototype_benchmark
+SC-0032,rider_006,indoor,open_face,Strap appears fastened,Strap appears fastened,18.51,synthetic_prototype_benchmark
+SC-0033,rider_006,daylight,full_face,Strap not visible,Verification uncertain,27.11,synthetic_prototype_benchmark
+SC-0034,rider_006,overcast,full_face,Strap appears fastened,Strap appears fastened,20.63,synthetic_prototype_benchmark
+SC-0035,rider_006,low_light,full_face,Verification uncertain,Verification uncertain,26.9,synthetic_prototype_benchmark
+SC-0036,rider_006,indoor,open_face,Strap appears fastened,Strap appears fastened,30.49,synthetic_prototype_benchmark
+SC-0037,rider_007,overcast,open_face,Strap appears fastened,Strap appears fastened,27.16,synthetic_prototype_benchmark
+SC-0038,rider_007,daylight,full_face,Strap appears fastened,Strap appears fastened,27.67,synthetic_prototype_benchmark
+SC-0039,rider_007,overcast,half_shell,Strap appears unfastened,Strap appears unfastened,22.96,synthetic_prototype_benchmark
+SC-0040,rider_007,indoor,open_face,Strap appears fastened,Strap appears fastened,27.77,synthetic_prototype_benchmark
+SC-0041,rider_007,indoor,full_face,Strap not visible,Strap not visible,26.06,synthetic_prototype_benchmark
+SC-0042,rider_007,daylight,open_face,Strap not visible,Strap not visible,26.23,synthetic_prototype_benchmark
+SC-0043,rider_008,daylight,full_face,Strap appears fastened,Verification uncertain,28.4,synthetic_prototype_benchmark
+SC-0044,rider_008,overcast,full_face,Strap appears fastened,Strap appears fastened,22.5,synthetic_prototype_benchmark
+SC-0045,rider_008,daylight,open_face,Strap appears fastened,Strap appears unfastened,21.63,synthetic_prototype_benchmark
+SC-0046,rider_008,daylight,full_face,Verification uncertain,Strap not visible,17.99,synthetic_prototype_benchmark
+SC-0047,rider_008,daylight,full_face,Strap appears unfastened,Strap appears unfastened,22.23,synthetic_prototype_benchmark
+SC-0048,rider_008,indoor,half_shell,Strap appears fastened,Strap appears unfastened,19.75,synthetic_prototype_benchmark
+SC-0049,rider_009,daylight,full_face,Strap appears fastened,Strap appears fastened,30.71,synthetic_prototype_benchmark
+SC-0050,rider_009,low_light,full_face,Strap appears fastened,Verification uncertain,26.5,synthetic_prototype_benchmark
+SC-0051,rider_009,indoor,full_face,Strap appears unfastened,Verification uncertain,19.79,synthetic_prototype_benchmark
+SC-0052,rider_009,low_light,full_face,Strap appears unfastened,Strap appears unfastened,26.01,synthetic_prototype_benchmark
+SC-0053,rider_009,overcast,full_face,Strap appears fastened,Strap appears fastened,25.23,synthetic_prototype_benchmark
+SC-0054,rider_009,low_light,half_shell,Strap appears fastened,Strap appears fastened,18.42,synthetic_prototype_benchmark
+SC-0055,rider_010,daylight,full_face,Strap appears fastened,Strap appears fastened,24.83,synthetic_prototype_benchmark
+SC-0056,rider_010,daylight,open_face,Strap appears fastened,Strap appears fastened,24.63,synthetic_prototype_benchmark
+SC-0057,rider_010,low_light,full_face,Strap not visible,Strap not visible,22.41,synthetic_prototype_benchmark
+SC-0058,rider_010,overcast,open_face,Verification uncertain,Verification uncertain,30.7,synthetic_prototype_benchmark
+SC-0059,rider_010,overcast,open_face,Strap appears fastened,Strap appears fastened,28.61,synthetic_prototype_benchmark
+SC-0060,rider_010,overcast,full_face,Strap appears fastened,Strap appears fastened,21.76,synthetic_prototype_benchmark
+SC-0061,rider_011,overcast,full_face,Strap appears fastened,Strap appears fastened,28.26,synthetic_prototype_benchmark
+SC-0062,rider_011,low_light,half_shell,Strap appears unfastened,Verification uncertain,25.62,synthetic_prototype_benchmark
+SC-0063,rider_011,daylight,full_face,Strap appears unfastened,Strap appears unfastened,31.23,synthetic_prototype_benchmark
+SC-0064,rider_011,indoor,full_face,Strap appears fastened,Strap appears fastened,21.76,synthetic_prototype_benchmark
+SC-0065,rider_011,low_light,open_face,Strap appears unfastened,Verification uncertain,24.16,synthetic_prototype_benchmark
+SC-0066,rider_011,indoor,open_face,Strap appears fastened,Strap appears fastened,28.16,synthetic_prototype_benchmark
+SC-0067,rider_012,low_light,half_shell,Strap appears unfastened,Verification uncertain,23.1,synthetic_prototype_benchmark
+SC-0068,rider_012,indoor,full_face,Strap appears unfastened,Strap appears unfastened,31.15,synthetic_prototype_benchmark
+SC-0069,rider_012,indoor,full_face,Strap appears fastened,Strap appears fastened,19.25,synthetic_prototype_benchmark
+SC-0070,rider_012,daylight,open_face,Strap appears fastened,Strap appears fastened,12.32,synthetic_prototype_benchmark
+SC-0071,rider_012,overcast,open_face,Strap appears fastened,Strap appears fastened,23.12,synthetic_prototype_benchmark
+SC-0072,rider_012,low_light,full_face,Strap not visible,Strap not visible,19.97,synthetic_prototype_benchmark
+SC-0073,rider_013,daylight,full_face,Strap appears fastened,Strap appears fastened,32.3,synthetic_prototype_benchmark
+SC-0074,rider_013,daylight,half_shell,Verification uncertain,Verification uncertain,32.95,synthetic_prototype_benchmark
+SC-0075,rider_013,daylight,full_face,Strap appears unfastened,Strap appears unfastened,21.98,synthetic_prototype_benchmark
+SC-0076,rider_013,daylight,full_face,Strap appears fastened,Verification uncertain,20.98,synthetic_prototype_benchmark
+SC-0077,rider_013,indoor,full_face,Strap appears fastened,Strap appears fastened,24.59,synthetic_prototype_benchmark
+SC-0078,rider_013,indoor,full_face,Strap appears unfastened,Strap appears unfastened,30.3,synthetic_prototype_benchmark
+SC-0079,rider_014,daylight,full_face,Strap appears unfastened,Strap appears unfastened,25.7,synthetic_prototype_benchmark
+SC-0080,rider_014,indoor,full_face,Strap appears fastened,Strap appears fastened,30.09,synthetic_prototype_benchmark
+SC-0081,rider_014,daylight,half_shell,Strap not visible,Verification uncertain,27.83,synthetic_prototype_benchmark
+SC-0082,rider_014,daylight,open_face,Strap appears fastened,Strap appears fastened,18.07,synthetic_prototype_benchmark
+SC-0083,rider_014,daylight,full_face,Strap appears unfastened,Strap appears unfastened,26.06,synthetic_prototype_benchmark
+SC-0084,rider_014,daylight,full_face,Strap appears fastened,Strap appears fastened,22.24,synthetic_prototype_benchmark
+SC-0085,rider_015,overcast,full_face,Verification uncertain,Verification uncertain,22.51,synthetic_prototype_benchmark
+SC-0086,rider_015,daylight,open_face,Strap appears fastened,Strap appears fastened,26.74,synthetic_prototype_benchmark
+SC-0087,rider_015,indoor,full_face,Strap appears fastened,Strap appears fastened,21.55,synthetic_prototype_benchmark
+SC-0088,rider_015,daylight,open_face,Strap appears fastened,Strap appears fastened,27.52,synthetic_prototype_benchmark
+SC-0089,rider_015,low_light,full_face,Strap appears unfastened,Verification uncertain,26.1,synthetic_prototype_benchmark
+SC-0090,rider_015,daylight,half_shell,Strap appears fastened,Strap appears fastened,20.91,synthetic_prototype_benchmark
+SC-0091,rider_016,low_light,open_face,Strap appears fastened,Strap appears fastened,18.37,synthetic_prototype_benchmark
+SC-0092,rider_016,daylight,open_face,Strap appears fastened,Strap appears fastened,24.96,synthetic_prototype_benchmark
+SC-0093,rider_016,indoor,full_face,Strap appears fastened,Strap appears fastened,29.63,synthetic_prototype_benchmark
+SC-0094,rider_016,indoor,half_shell,Strap not visible,Strap not visible,22.01,synthetic_prototype_benchmark
+SC-0095,rider_016,daylight,full_face,Strap appears fastened,Strap appears fastened,23.78,synthetic_prototype_benchmark
+SC-0096,rider_016,daylight,full_face,Verification uncertain,Verification uncertain,25.02,synthetic_prototype_benchmark
+SC-0097,rider_017,overcast,open_face,Strap appears unfastened,Strap appears unfastened,29.78,synthetic_prototype_benchmark
+SC-0098,rider_017,overcast,full_face,Strap not visible,Strap not visible,26.97,synthetic_prototype_benchmark
+SC-0099,rider_017,daylight,half_shell,Strap not visible,Strap not visible,19.67,synthetic_prototype_benchmark
+SC-0100,rider_017,daylight,full_face,Strap appears fastened,Strap appears fastened,19.84,synthetic_prototype_benchmark
+SC-0101,rider_017,overcast,half_shell,Strap appears fastened,Strap appears fastened,26.31,synthetic_prototype_benchmark
+SC-0102,rider_017,overcast,open_face,Verification uncertain,Verification uncertain,30.68,synthetic_prototype_benchmark
+SC-0103,rider_018,low_light,half_shell,Strap appears unfastened,Strap appears unfastened,26.56,synthetic_prototype_benchmark
+SC-0104,rider_018,low_light,full_face,Verification uncertain,Verification uncertain,38.09,synthetic_prototype_benchmark
+SC-0105,rider_018,indoor,full_face,Verification uncertain,Verification uncertain,19.88,synthetic_prototype_benchmark
+SC-0106,rider_018,overcast,open_face,Strap not visible,Verification uncertain,22.92,synthetic_prototype_benchmark
+SC-0107,rider_018,indoor,full_face,Strap appears fastened,Strap appears fastened,18.82,synthetic_prototype_benchmark
+SC-0108,rider_018,low_light,half_shell,Strap appears unfastened,Verification uncertain,28.21,synthetic_prototype_benchmark
+SC-0109,rider_019,overcast,half_shell,Strap not visible,Strap not visible,22.75,synthetic_prototype_benchmark
+SC-0110,rider_019,overcast,half_shell,Strap appears unfastened,Strap appears unfastened,18.83,synthetic_prototype_benchmark
+SC-0111,rider_019,daylight,full_face,Strap not visible,Verification uncertain,28.72,synthetic_prototype_benchmark
+SC-0112,rider_019,low_light,open_face,Strap appears unfastened,Strap appears unfastened,16.55,synthetic_prototype_benchmark
+SC-0113,rider_019,daylight,full_face,Strap appears fastened,Strap appears fastened,26.68,synthetic_prototype_benchmark
+SC-0114,rider_019,indoor,full_face,Strap appears unfastened,Strap appears unfastened,36.96,synthetic_prototype_benchmark
+SC-0115,rider_020,overcast,full_face,Strap appears fastened,Strap appears fastened,25.21,synthetic_prototype_benchmark
+SC-0116,rider_020,overcast,open_face,Strap appears fastened,Strap appears unfastened,28.91,synthetic_prototype_benchmark
+SC-0117,rider_020,daylight,open_face,Strap appears fastened,Strap appears fastened,26.29,synthetic_prototype_benchmark
+SC-0118,rider_020,overcast,open_face,Strap appears fastened,Strap appears fastened,23.2,synthetic_prototype_benchmark
+SC-0119,rider_020,overcast,half_shell,Strap not visible,Strap not visible,21.23,synthetic_prototype_benchmark
+SC-0120,rider_020,low_light,full_face,Strap appears unfastened,Strap appears unfastened,20.71,synthetic_prototype_benchmark
+SC-0121,rider_021,overcast,open_face,Strap appears unfastened,Strap appears unfastened,19.36,synthetic_prototype_benchmark
+SC-0122,rider_021,indoor,open_face,Strap not visible,Strap not visible,22.66,synthetic_prototype_benchmark
+SC-0123,rider_021,daylight,open_face,Strap appears unfastened,Verification uncertain,17.55,synthetic_prototype_benchmark
+SC-0124,rider_021,overcast,half_shell,Strap appears fastened,Strap appears fastened,25.8,synthetic_prototype_benchmark
+SC-0125,rider_021,indoor,open_face,Verification uncertain,Verification uncertain,34.36,synthetic_prototype_benchmark
+SC-0126,rider_021,daylight,full_face,Strap not visible,Strap not visible,18.57,synthetic_prototype_benchmark
+SC-0127,rider_022,low_light,full_face,Strap appears unfastened,Strap appears unfastened,18.68,synthetic_prototype_benchmark
+SC-0128,rider_022,overcast,full_face,Verification uncertain,Strap not visible,28.71,synthetic_prototype_benchmark
+SC-0129,rider_022,low_light,half_shell,Verification uncertain,Verification uncertain,21.29,synthetic_prototype_benchmark
+SC-0130,rider_022,daylight,half_shell,Strap appears unfastened,Strap appears unfastened,24.53,synthetic_prototype_benchmark
+SC-0131,rider_022,low_light,full_face,Verification uncertain,Verification uncertain,22.35,synthetic_prototype_benchmark
+SC-0132,rider_022,daylight,full_face,Strap appears unfastened,Strap appears unfastened,21.16,synthetic_prototype_benchmark
+SC-0133,rider_023,overcast,open_face,Strap appears fastened,Strap appears fastened,27.23,synthetic_prototype_benchmark
+SC-0134,rider_023,low_light,full_face,Strap not visible,Verification uncertain,21.66,synthetic_prototype_benchmark
+SC-0135,rider_023,indoor,full_face,Strap appears unfastened,Strap appears unfastened,20.67,synthetic_prototype_benchmark
+SC-0136,rider_023,overcast,open_face,Strap not visible,Strap not visible,24.81,synthetic_prototype_benchmark
+SC-0137,rider_023,low_light,full_face,Strap appears fastened,Verification uncertain,24.52,synthetic_prototype_benchmark
+SC-0138,rider_023,overcast,full_face,Strap appears fastened,Strap appears fastened,28.75,synthetic_prototype_benchmark
+SC-0139,rider_024,daylight,half_shell,Verification uncertain,Verification uncertain,25.21,synthetic_prototype_benchmark
+SC-0140,rider_024,indoor,open_face,Strap not visible,Strap not visible,32.48,synthetic_prototype_benchmark
+SC-0141,rider_024,low_light,half_shell,Strap appears unfastened,Strap appears unfastened,26.91,synthetic_prototype_benchmark
+SC-0142,rider_024,overcast,full_face,Strap appears unfastened,Strap appears unfastened,26.34,synthetic_prototype_benchmark
+SC-0143,rider_024,daylight,full_face,Strap appears unfastened,Strap appears unfastened,26.69,synthetic_prototype_benchmark
+SC-0144,rider_024,low_light,full_face,Strap appears unfastened,Strap appears unfastened,31.04,synthetic_prototype_benchmark
+SC-0145,rider_025,overcast,full_face,Strap appears fastened,Strap appears fastened,20.95,synthetic_prototype_benchmark
+SC-0146,rider_025,low_light,open_face,Strap appears unfastened,Verification uncertain,19.26,synthetic_prototype_benchmark
+SC-0147,rider_025,daylight,full_face,Strap appears fastened,Strap appears fastened,32.8,synthetic_prototype_benchmark
+SC-0148,rider_025,indoor,half_shell,Verification uncertain,Strap not visible,21.53,synthetic_prototype_benchmark
+SC-0149,rider_025,low_light,full_face,Strap appears unfastened,Verification uncertain,21.75,synthetic_prototype_benchmark
+SC-0150,rider_025,overcast,half_shell,Strap appears fastened,Strap appears fastened,20.13,synthetic_prototype_benchmark
+SC-0151,rider_026,daylight,open_face,Strap appears unfastened,Strap appears unfastened,28.25,synthetic_prototype_benchmark
+SC-0152,rider_026,low_light,open_face,Strap not visible,Verification uncertain,26.2,synthetic_prototype_benchmark
+SC-0153,rider_026,indoor,open_face,Strap appears fastened,Strap appears unfastened,23.5,synthetic_prototype_benchmark
+SC-0154,rider_026,daylight,full_face,Strap appears unfastened,Strap appears unfastened,20.21,synthetic_prototype_benchmark
+SC-0155,rider_026,indoor,full_face,Verification uncertain,Verification uncertain,32.29,synthetic_prototype_benchmark
+SC-0156,rider_026,indoor,open_face,Strap appears fastened,Strap appears fastened,23.47,synthetic_prototype_benchmark
+SC-0157,rider_027,overcast,open_face,Strap appears fastened,Strap appears fastened,22.71,synthetic_prototype_benchmark
+SC-0158,rider_027,daylight,open_face,Verification uncertain,Strap not visible,26.11,synthetic_prototype_benchmark
+SC-0159,rider_027,daylight,open_face,Strap appears fastened,Strap appears fastened,24.14,synthetic_prototype_benchmark
+SC-0160,rider_027,daylight,open_face,Verification uncertain,Verification uncertain,23.97,synthetic_prototype_benchmark
+SC-0161,rider_027,overcast,full_face,Strap appears fastened,Strap appears fastened,24.04,synthetic_prototype_benchmark
+SC-0162,rider_027,low_light,full_face,Strap appears fastened,Strap appears fastened,22.87,synthetic_prototype_benchmark
+SC-0163,rider_028,low_light,full_face,Strap appears fastened,Strap appears fastened,27.3,synthetic_prototype_benchmark
+SC-0164,rider_028,daylight,full_face,Strap appears unfastened,Strap appears unfastened,23.62,synthetic_prototype_benchmark
+SC-0165,rider_028,daylight,open_face,Strap appears unfastened,Strap appears unfastened,18.31,synthetic_prototype_benchmark
+SC-0166,rider_028,overcast,full_face,Verification uncertain,Verification uncertain,18.3,synthetic_prototype_benchmark
+SC-0167,rider_028,indoor,full_face,Verification uncertain,Verification uncertain,23.9,synthetic_prototype_benchmark
+SC-0168,rider_028,daylight,open_face,Strap appears unfastened,Strap appears unfastened,24.6,synthetic_prototype_benchmark
+SC-0169,rider_029,daylight,full_face,Strap not visible,Strap not visible,25.55,synthetic_prototype_benchmark
+SC-0170,rider_029,overcast,full_face,Strap appears unfastened,Strap appears unfastened,25.42,synthetic_prototype_benchmark
+SC-0171,rider_029,indoor,full_face,Strap appears fastened,Strap appears fastened,27.22,synthetic_prototype_benchmark
+SC-0172,rider_029,low_light,open_face,Strap appears unfastened,Verification uncertain,28.72,synthetic_prototype_benchmark
+SC-0173,rider_029,daylight,open_face,Strap appears fastened,Strap appears fastened,19.88,synthetic_prototype_benchmark
+SC-0174,rider_029,daylight,half_shell,Strap appears unfastened,Strap appears unfastened,28.2,synthetic_prototype_benchmark
+SC-0175,rider_030,indoor,open_face,Verification uncertain,Verification uncertain,24.05,synthetic_prototype_benchmark
+SC-0176,rider_030,daylight,full_face,Verification uncertain,Verification uncertain,20.7,synthetic_prototype_benchmark
+SC-0177,rider_030,low_light,full_face,Strap appears fastened,Strap appears fastened,29.63,synthetic_prototype_benchmark
+SC-0178,rider_030,daylight,full_face,Strap not visible,Strap not visible,23.54,synthetic_prototype_benchmark
+SC-0179,rider_030,overcast,open_face,Strap not visible,Strap not visible,16.33,synthetic_prototype_benchmark
+SC-0180,rider_030,low_light,open_face,Verification uncertain,Verification uncertain,21.99,synthetic_prototype_benchmark
+SC-0181,rider_031,overcast,full_face,Strap appears unfastened,Strap appears unfastened,21.63,synthetic_prototype_benchmark
+SC-0182,rider_031,daylight,open_face,Verification uncertain,Verification uncertain,16.3,synthetic_prototype_benchmark
+SC-0183,rider_031,daylight,open_face,Strap appears fastened,Verification uncertain,29.12,synthetic_prototype_benchmark
+SC-0184,rider_031,daylight,full_face,Strap appears fastened,Strap appears fastened,22.35,synthetic_prototype_benchmark
+SC-0185,rider_031,daylight,full_face,Verification uncertain,Verification uncertain,23.52,synthetic_prototype_benchmark
+SC-0186,rider_031,daylight,full_face,Strap appears unfastened,Strap appears unfastened,29.66,synthetic_prototype_benchmark
+SC-0187,rider_032,daylight,open_face,Strap appears fastened,Strap appears fastened,27.44,synthetic_prototype_benchmark
+SC-0188,rider_032,low_light,open_face,Strap appears fastened,Strap appears fastened,23.51,synthetic_prototype_benchmark
+SC-0189,rider_032,daylight,open_face,Strap appears fastened,Strap appears fastened,24.02,synthetic_prototype_benchmark
+SC-0190,rider_032,daylight,half_shell,Strap appears unfastened,Strap appears unfastened,22.14,synthetic_prototype_benchmark
+SC-0191,rider_032,low_light,open_face,Strap appears unfastened,Strap appears unfastened,23.98,synthetic_prototype_benchmark
+SC-0192,rider_032,daylight,half_shell,Strap not visible,Verification uncertain,24.31,synthetic_prototype_benchmark
+SC-0193,rider_033,low_light,open_face,Strap appears fastened,Strap appears fastened,20.06,synthetic_prototype_benchmark
+SC-0194,rider_033,daylight,full_face,Strap not visible,Strap not visible,23.04,synthetic_prototype_benchmark
+SC-0195,rider_033,indoor,open_face,Strap appears fastened,Strap appears fastened,26.96,synthetic_prototype_benchmark
+SC-0196,rider_033,daylight,open_face,Verification uncertain,Verification uncertain,30.41,synthetic_prototype_benchmark
+SC-0197,rider_033,daylight,half_shell,Strap appears fastened,Strap appears fastened,26.37,synthetic_prototype_benchmark
+SC-0198,rider_033,daylight,open_face,Strap appears unfastened,Verification uncertain,23.58,synthetic_prototype_benchmark
+SC-0199,rider_034,daylight,full_face,Strap not visible,Strap not visible,18.68,synthetic_prototype_benchmark
+SC-0200,rider_034,daylight,half_shell,Strap appears unfastened,Strap appears unfastened,25.8,synthetic_prototype_benchmark
+SC-0201,rider_034,daylight,open_face,Strap appears unfastened,Strap appears unfastened,26.12,synthetic_prototype_benchmark
+SC-0202,rider_034,daylight,open_face,Strap appears fastened,Strap appears fastened,27.4,synthetic_prototype_benchmark
+SC-0203,rider_034,overcast,open_face,Strap appears unfastened,Verification uncertain,29.96,synthetic_prototype_benchmark
+SC-0204,rider_034,daylight,half_shell,Strap appears unfastened,Verification uncertain,29.0,synthetic_prototype_benchmark
+SC-0205,rider_035,low_light,open_face,Strap appears fastened,Verification uncertain,26.34,synthetic_prototype_benchmark
+SC-0206,rider_035,indoor,full_face,Strap appears unfastened,Strap appears unfastened,30.77,synthetic_prototype_benchmark
+SC-0207,rider_035,indoor,open_face,Strap not visible,Strap not visible,19.64,synthetic_prototype_benchmark
+SC-0208,rider_035,daylight,full_face,Strap appears fastened,Strap appears fastened,25.43,synthetic_prototype_benchmark
+SC-0209,rider_035,daylight,open_face,Strap not visible,Strap not visible,19.79,synthetic_prototype_benchmark
+SC-0210,rider_035,daylight,full_face,Strap appears fastened,Strap appears fastened,20.92,synthetic_prototype_benchmark
+SC-0211,rider_036,overcast,full_face,Strap appears fastened,Strap appears fastened,29.16,synthetic_prototype_benchmark
+SC-0212,rider_036,daylight,full_face,Strap appears fastened,Strap appears fastened,28.4,synthetic_prototype_benchmark
+SC-0213,rider_036,daylight,full_face,Strap appears fastened,Strap appears fastened,26.92,synthetic_prototype_benchmark
+SC-0214,rider_036,daylight,open_face,Strap not visible,Strap not visible,22.08,synthetic_prototype_benchmark
+SC-0215,rider_036,daylight,half_shell,Strap not visible,Strap not visible,25.83,synthetic_prototype_benchmark
+SC-0216,rider_036,daylight,open_face,Strap appears fastened,Strap appears fastened,24.32,synthetic_prototype_benchmark
+SC-0217,rider_037,overcast,open_face,Strap not visible,Strap not visible,26.28,synthetic_prototype_benchmark
+SC-0218,rider_037,overcast,full_face,Strap appears fastened,Strap appears fastened,27.92,synthetic_prototype_benchmark
+SC-0219,rider_037,low_light,full_face,Strap appears fastened,Verification uncertain,28.49,synthetic_prototype_benchmark
+SC-0220,rider_037,low_light,open_face,Strap appears unfastened,Strap appears unfastened,20.96,synthetic_prototype_benchmark
+SC-0221,rider_037,indoor,half_shell,Strap appears unfastened,Strap appears unfastened,30.46,synthetic_prototype_benchmark
+SC-0222,rider_037,overcast,full_face,Strap appears unfastened,Strap appears unfastened,24.89,synthetic_prototype_benchmark
+SC-0223,rider_038,daylight,open_face,Verification uncertain,Verification uncertain,18.74,synthetic_prototype_benchmark
+SC-0224,rider_038,daylight,open_face,Strap appears fastened,Strap appears fastened,18.39,synthetic_prototype_benchmark
+SC-0225,rider_038,low_light,open_face,Strap appears unfastened,Verification uncertain,21.38,synthetic_prototype_benchmark
+SC-0226,rider_038,daylight,full_face,Strap appears unfastened,Strap appears unfastened,27.99,synthetic_prototype_benchmark
+SC-0227,rider_038,daylight,full_face,Strap appears fastened,Verification uncertain,28.21,synthetic_prototype_benchmark
+SC-0228,rider_038,daylight,open_face,Verification uncertain,Verification uncertain,23.81,synthetic_prototype_benchmark
+SC-0229,rider_039,daylight,open_face,Strap not visible,Strap not visible,21.77,synthetic_prototype_benchmark
+SC-0230,rider_039,daylight,full_face,Strap appears unfastened,Strap appears unfastened,21.52,synthetic_prototype_benchmark
+SC-0231,rider_039,overcast,open_face,Strap appears fastened,Strap appears fastened,29.07,synthetic_prototype_benchmark
+SC-0232,rider_039,overcast,full_face,Strap not visible,Strap not visible,24.79,synthetic_prototype_benchmark
+SC-0233,rider_039,daylight,full_face,Strap appears unfastened,Strap appears unfastened,24.95,synthetic_prototype_benchmark
+SC-0234,rider_039,daylight,full_face,Strap appears fastened,Strap appears fastened,22.3,synthetic_prototype_benchmark
+SC-0235,rider_040,indoor,full_face,Verification uncertain,Verification uncertain,25.3,synthetic_prototype_benchmark
+SC-0236,rider_040,daylight,open_face,Strap not visible,Verification uncertain,28.87,synthetic_prototype_benchmark
+SC-0237,rider_040,daylight,full_face,Strap appears unfastened,Strap appears unfastened,22.6,synthetic_prototype_benchmark
+SC-0238,rider_040,low_light,full_face,Strap appears fastened,Verification uncertain,18.85,synthetic_prototype_benchmark
+SC-0239,rider_040,daylight,full_face,Strap not visible,Strap not visible,22.9,synthetic_prototype_benchmark
+SC-0240,rider_040,indoor,full_face,Strap appears fastened,Strap appears fastened,32.64,synthetic_prototype_benchmark
+SC-0241,rider_041,indoor,full_face,Strap appears fastened,Strap appears fastened,24.09,synthetic_prototype_benchmark
+SC-0242,rider_041,overcast,open_face,Strap appears fastened,Strap appears fastened,27.12,synthetic_prototype_benchmark
+SC-0243,rider_041,overcast,half_shell,Verification uncertain,Strap not visible,19.87,synthetic_prototype_benchmark
+SC-0244,rider_041,daylight,open_face,Strap appears fastened,Strap appears fastened,20.36,synthetic_prototype_benchmark
+SC-0245,rider_041,overcast,full_face,Strap not visible,Strap not visible,24.28,synthetic_prototype_benchmark
+SC-0246,rider_041,overcast,full_face,Strap appears fastened,Strap appears unfastened,21.47,synthetic_prototype_benchmark
+SC-0247,rider_042,daylight,full_face,Strap appears fastened,Strap appears fastened,28.79,synthetic_prototype_benchmark
+SC-0248,rider_042,indoor,full_face,Strap appears fastened,Strap appears fastened,20.74,synthetic_prototype_benchmark
+SC-0249,rider_042,daylight,half_shell,Strap appears fastened,Strap appears fastened,19.11,synthetic_prototype_benchmark
+SC-0250,rider_042,daylight,open_face,Strap appears fastened,Verification uncertain,23.62,synthetic_prototype_benchmark
+SC-0251,rider_042,daylight,open_face,Strap not visible,Strap not visible,19.72,synthetic_prototype_benchmark
+SC-0252,rider_042,indoor,full_face,Strap appears fastened,Strap appears fastened,24.97,synthetic_prototype_benchmark
+SC-0253,rider_043,daylight,open_face,Strap appears fastened,Strap appears fastened,20.32,synthetic_prototype_benchmark
+SC-0254,rider_043,indoor,half_shell,Strap not visible,Verification uncertain,27.55,synthetic_prototype_benchmark
+SC-0255,rider_043,low_light,half_shell,Verification uncertain,Verification uncertain,24.92,synthetic_prototype_benchmark
+SC-0256,rider_043,daylight,half_shell,Verification uncertain,Strap not visible,33.65,synthetic_prototype_benchmark
+SC-0257,rider_043,indoor,open_face,Strap appears fastened,Strap appears fastened,24.43,synthetic_prototype_benchmark
+SC-0258,rider_043,low_light,full_face,Strap appears unfastened,Strap appears unfastened,19.28,synthetic_prototype_benchmark
+SC-0259,rider_044,overcast,full_face,Verification uncertain,Strap not visible,26.4,synthetic_prototype_benchmark
+SC-0260,rider_044,low_light,open_face,Strap appears fastened,Strap appears fastened,12.17,synthetic_prototype_benchmark
+SC-0261,rider_044,overcast,full_face,Strap appears unfastened,Strap appears unfastened,25.0,synthetic_prototype_benchmark
+SC-0262,rider_044,daylight,full_face,Strap appears fastened,Strap appears fastened,21.68,synthetic_prototype_benchmark
+SC-0263,rider_044,overcast,full_face,Strap appears unfastened,Strap appears unfastened,18.57,synthetic_prototype_benchmark
+SC-0264,rider_044,daylight,full_face,Strap appears fastened,Strap appears fastened,24.58,synthetic_prototype_benchmark
+SC-0265,rider_045,daylight,full_face,Strap not visible,Strap not visible,25.39,synthetic_prototype_benchmark
+SC-0266,rider_045,overcast,full_face,Strap appears unfastened,Strap appears unfastened,24.39,synthetic_prototype_benchmark
+SC-0267,rider_045,daylight,full_face,Verification uncertain,Strap not visible,21.32,synthetic_prototype_benchmark
+SC-0268,rider_045,indoor,full_face,Verification uncertain,Verification uncertain,18.5,synthetic_prototype_benchmark
+SC-0269,rider_045,overcast,open_face,Strap not visible,Strap not visible,25.44,synthetic_prototype_benchmark
+SC-0270,rider_045,indoor,half_shell,Strap appears fastened,Strap appears fastened,20.53,synthetic_prototype_benchmark
+SC-0271,rider_046,daylight,open_face,Verification uncertain,Strap not visible,24.37,synthetic_prototype_benchmark
+SC-0272,rider_046,overcast,full_face,Strap appears fastened,Strap appears fastened,25.08,synthetic_prototype_benchmark
+SC-0273,rider_046,daylight,open_face,Strap appears unfastened,Strap appears unfastened,23.19,synthetic_prototype_benchmark
+SC-0274,rider_046,indoor,open_face,Strap appears unfastened,Strap appears unfastened,21.63,synthetic_prototype_benchmark
+SC-0275,rider_046,daylight,full_face,Strap appears fastened,Strap appears fastened,21.62,synthetic_prototype_benchmark
+SC-0276,rider_046,low_light,full_face,Strap appears fastened,Strap appears fastened,20.58,synthetic_prototype_benchmark
+SC-0277,rider_047,daylight,half_shell,Strap appears unfastened,Strap appears unfastened,20.56,synthetic_prototype_benchmark
+SC-0278,rider_047,indoor,half_shell,Strap appears unfastened,Strap appears unfastened,18.45,synthetic_prototype_benchmark
+SC-0279,rider_047,low_light,half_shell,Strap appears unfastened,Strap appears unfastened,24.87,synthetic_prototype_benchmark
+SC-0280,rider_047,daylight,full_face,Strap appears unfastened,Strap appears unfastened,34.08,synthetic_prototype_benchmark
+SC-0281,rider_047,daylight,full_face,Strap appears fastened,Strap appears fastened,18.75,synthetic_prototype_benchmark
+SC-0282,rider_047,low_light,open_face,Strap appears fastened,Strap appears unfastened,20.53,synthetic_prototype_benchmark
+SC-0283,rider_048,overcast,full_face,Verification uncertain,Verification uncertain,21.94,synthetic_prototype_benchmark
+SC-0284,rider_048,daylight,half_shell,Strap appears fastened,Strap appears fastened,27.84,synthetic_prototype_benchmark
+SC-0285,rider_048,daylight,open_face,Strap appears fastened,Strap appears fastened,29.41,synthetic_prototype_benchmark
+SC-0286,rider_048,indoor,full_face,Strap appears fastened,Strap appears fastened,19.79,synthetic_prototype_benchmark
+SC-0287,rider_048,daylight,open_face,Verification uncertain,Verification uncertain,33.05,synthetic_prototype_benchmark
+SC-0288,rider_048,overcast,full_face,Strap appears fastened,Verification uncertain,29.41,synthetic_prototype_benchmark
+SC-0289,rider_049,daylight,full_face,Strap not visible,Strap not visible,21.63,synthetic_prototype_benchmark
+SC-0290,rider_049,overcast,full_face,Strap appears fastened,Strap appears fastened,19.9,synthetic_prototype_benchmark
+SC-0291,rider_049,overcast,open_face,Strap appears unfastened,Strap appears unfastened,15.2,synthetic_prototype_benchmark
+SC-0292,rider_049,daylight,full_face,Strap not visible,Strap not visible,25.49,synthetic_prototype_benchmark
+SC-0293,rider_049,indoor,full_face,Strap appears fastened,Strap appears fastened,31.64,synthetic_prototype_benchmark
+SC-0294,rider_049,indoor,full_face,Strap not visible,Strap not visible,23.55,synthetic_prototype_benchmark
+SC-0295,rider_050,daylight,full_face,Strap appears unfastened,Verification uncertain,20.85,synthetic_prototype_benchmark
+SC-0296,rider_050,daylight,full_face,Strap appears unfastened,Strap appears unfastened,20.62,synthetic_prototype_benchmark
+SC-0297,rider_050,daylight,full_face,Strap appears fastened,Strap appears fastened,27.55,synthetic_prototype_benchmark
+SC-0298,rider_050,indoor,open_face,Strap appears unfastened,Strap appears unfastened,23.12,synthetic_prototype_benchmark
+SC-0299,rider_050,low_light,full_face,Verification uncertain,Verification uncertain,22.8,synthetic_prototype_benchmark
+SC-0300,rider_050,daylight,full_face,Strap appears unfastened,Strap appears unfastened,24.69,synthetic_prototype_benchmark
+SC-0301,rider_051,daylight,full_face,Strap appears fastened,Strap appears fastened,19.3,synthetic_prototype_benchmark
+SC-0302,rider_051,overcast,open_face,Strap appears fastened,Verification uncertain,20.61,synthetic_prototype_benchmark
+SC-0303,rider_051,daylight,full_face,Strap appears fastened,Strap appears fastened,25.72,synthetic_prototype_benchmark
+SC-0304,rider_051,daylight,full_face,Strap appears unfastened,Strap appears unfastened,23.32,synthetic_prototype_benchmark
+SC-0305,rider_051,daylight,open_face,Strap appears fastened,Strap appears fastened,31.02,synthetic_prototype_benchmark
+SC-0306,rider_051,overcast,full_face,Strap appears fastened,Strap appears fastened,17.43,synthetic_prototype_benchmark
+SC-0307,rider_052,indoor,half_shell,Strap appears fastened,Strap appears fastened,18.02,synthetic_prototype_benchmark
+SC-0308,rider_052,daylight,open_face,Strap appears unfastened,Strap appears unfastened,20.05,synthetic_prototype_benchmark
+SC-0309,rider_052,indoor,open_face,Strap appears fastened,Strap appears fastened,24.68,synthetic_prototype_benchmark
+SC-0310,rider_052,daylight,open_face,Verification uncertain,Verification uncertain,29.2,synthetic_prototype_benchmark
+SC-0311,rider_052,overcast,full_face,Strap not visible,Strap not visible,30.5,synthetic_prototype_benchmark
+SC-0312,rider_052,indoor,open_face,Strap not visible,Strap not visible,22.69,synthetic_prototype_benchmark
+SC-0313,rider_053,indoor,full_face,Strap appears unfastened,Strap appears unfastened,27.67,synthetic_prototype_benchmark
+SC-0314,rider_053,indoor,full_face,Strap appears fastened,Strap appears fastened,22.19,synthetic_prototype_benchmark
+SC-0315,rider_053,low_light,open_face,Strap not visible,Verification uncertain,27.98,synthetic_prototype_benchmark
+SC-0316,rider_053,indoor,full_face,Strap not visible,Strap not visible,26.95,synthetic_prototype_benchmark
+SC-0317,rider_053,daylight,half_shell,Strap appears unfastened,Strap appears unfastened,26.82,synthetic_prototype_benchmark
+SC-0318,rider_053,overcast,full_face,Verification uncertain,Verification uncertain,30.94,synthetic_prototype_benchmark
+SC-0319,rider_054,daylight,full_face,Verification uncertain,Verification uncertain,20.23,synthetic_prototype_benchmark
+SC-0320,rider_054,daylight,open_face,Strap appears fastened,Strap appears fastened,18.94,synthetic_prototype_benchmark
+SC-0321,rider_054,overcast,full_face,Strap not visible,Strap not visible,29.52,synthetic_prototype_benchmark
+SC-0322,rider_054,indoor,full_face,Strap appears fastened,Strap appears fastened,19.41,synthetic_prototype_benchmark
+SC-0323,rider_054,daylight,half_shell,Verification uncertain,Verification uncertain,30.25,synthetic_prototype_benchmark
+SC-0324,rider_054,daylight,full_face,Strap appears fastened,Strap appears unfastened,26.64,synthetic_prototype_benchmark
+SC-0325,rider_055,overcast,half_shell,Strap appears fastened,Strap appears fastened,23.34,synthetic_prototype_benchmark
+SC-0326,rider_055,overcast,full_face,Strap appears fastened,Strap appears fastened,30.94,synthetic_prototype_benchmark
+SC-0327,rider_055,daylight,open_face,Strap appears fastened,Strap appears fastened,21.5,synthetic_prototype_benchmark
+SC-0328,rider_055,daylight,full_face,Strap not visible,Strap not visible,21.37,synthetic_prototype_benchmark
+SC-0329,rider_055,indoor,full_face,Strap appears fastened,Verification uncertain,22.83,synthetic_prototype_benchmark
+SC-0330,rider_055,overcast,open_face,Strap appears fastened,Strap appears fastened,34.78,synthetic_prototype_benchmark
+SC-0331,rider_056,daylight,full_face,Strap appears fastened,Strap appears fastened,23.17,synthetic_prototype_benchmark
+SC-0332,rider_056,daylight,half_shell,Strap not visible,Strap not visible,28.21,synthetic_prototype_benchmark
+SC-0333,rider_056,daylight,full_face,Strap appears unfastened,Strap appears unfastened,23.4,synthetic_prototype_benchmark
+SC-0334,rider_056,daylight,open_face,Verification uncertain,Verification uncertain,30.52,synthetic_prototype_benchmark
+SC-0335,rider_056,daylight,full_face,Strap not visible,Strap not visible,26.55,synthetic_prototype_benchmark
+SC-0336,rider_056,low_light,open_face,Strap appears unfastened,Strap appears unfastened,30.42,synthetic_prototype_benchmark
+SC-0337,rider_057,indoor,open_face,Strap not visible,Strap not visible,23.9,synthetic_prototype_benchmark
+SC-0338,rider_057,overcast,full_face,Strap appears unfastened,Strap appears unfastened,25.87,synthetic_prototype_benchmark
+SC-0339,rider_057,daylight,full_face,Strap appears fastened,Strap appears fastened,25.02,synthetic_prototype_benchmark
+SC-0340,rider_057,daylight,full_face,Strap appears unfastened,Strap appears unfastened,29.28,synthetic_prototype_benchmark
+SC-0341,rider_057,indoor,open_face,Verification uncertain,Verification uncertain,27.3,synthetic_prototype_benchmark
+SC-0342,rider_057,indoor,open_face,Strap not visible,Verification uncertain,19.83,synthetic_prototype_benchmark
+SC-0343,rider_058,low_light,full_face,Strap appears fastened,Strap appears fastened,23.34,synthetic_prototype_benchmark
+SC-0344,rider_058,overcast,full_face,Strap not visible,Strap not visible,20.79,synthetic_prototype_benchmark
+SC-0345,rider_058,low_light,full_face,Verification uncertain,Verification uncertain,20.71,synthetic_prototype_benchmark
+SC-0346,rider_058,daylight,full_face,Strap appears fastened,Verification uncertain,17.01,synthetic_prototype_benchmark
+SC-0347,rider_058,daylight,full_face,Strap appears fastened,Strap appears fastened,31.52,synthetic_prototype_benchmark
+SC-0348,rider_058,low_light,open_face,Strap appears unfastened,Verification uncertain,24.78,synthetic_prototype_benchmark
+SC-0349,rider_059,daylight,full_face,Strap appears unfastened,Strap appears unfastened,20.95,synthetic_prototype_benchmark
+SC-0350,rider_059,daylight,full_face,Strap not visible,Strap not visible,27.6,synthetic_prototype_benchmark
+SC-0351,rider_059,low_light,half_shell,Strap appears fastened,Strap appears fastened,29.76,synthetic_prototype_benchmark
+SC-0352,rider_059,low_light,open_face,Strap appears fastened,Verification uncertain,26.27,synthetic_prototype_benchmark
+SC-0353,rider_059,daylight,full_face,Verification uncertain,Verification uncertain,24.23,synthetic_prototype_benchmark
+SC-0354,rider_059,daylight,half_shell,Strap appears fastened,Strap appears fastened,15.46,synthetic_prototype_benchmark
+SC-0355,rider_060,daylight,open_face,Strap appears unfastened,Strap appears unfastened,22.26,synthetic_prototype_benchmark
+SC-0356,rider_060,daylight,full_face,Strap appears unfastened,Strap appears unfastened,27.42,synthetic_prototype_benchmark
+SC-0357,rider_060,overcast,full_face,Strap appears unfastened,Strap appears unfastened,22.21,synthetic_prototype_benchmark
+SC-0358,rider_060,indoor,full_face,Strap appears fastened,Strap appears fastened,23.87,synthetic_prototype_benchmark
+SC-0359,rider_060,overcast,full_face,Strap appears unfastened,Strap appears unfastened,18.17,synthetic_prototype_benchmark
+SC-0360,rider_060,daylight,open_face,Strap appears fastened,Strap appears fastened,17.53,synthetic_prototype_benchmark
+SC-0361,rider_061,daylight,full_face,Strap not visible,Strap not visible,24.95,synthetic_prototype_benchmark
+SC-0362,rider_061,daylight,open_face,Strap not visible,Strap not visible,28.02,synthetic_prototype_benchmark
+SC-0363,rider_061,overcast,open_face,Strap appears unfastened,Strap appears unfastened,22.59,synthetic_prototype_benchmark
+SC-0364,rider_061,overcast,full_face,Strap appears fastened,Strap appears fastened,18.48,synthetic_prototype_benchmark
+SC-0365,rider_061,low_light,full_face,Strap not visible,Verification uncertain,18.36,synthetic_prototype_benchmark
+SC-0366,rider_061,indoor,full_face,Verification uncertain,Verification uncertain,18.12,synthetic_prototype_benchmark
+SC-0367,rider_062,daylight,half_shell,Strap appears fastened,Strap appears fastened,16.96,synthetic_prototype_benchmark
+SC-0368,rider_062,daylight,open_face,Strap appears unfastened,Strap appears unfastened,24.18,synthetic_prototype_benchmark
+SC-0369,rider_062,overcast,full_face,Strap appears unfastened,Strap appears unfastened,26.22,synthetic_prototype_benchmark
+SC-0370,rider_062,daylight,open_face,Strap appears unfastened,Strap appears unfastened,27.28,synthetic_prototype_benchmark
+SC-0371,rider_062,daylight,full_face,Strap not visible,Strap not visible,28.23,synthetic_prototype_benchmark
+SC-0372,rider_062,overcast,half_shell,Strap appears unfastened,Strap appears unfastened,18.96,synthetic_prototype_benchmark
+SC-0373,rider_063,daylight,open_face,Strap appears unfastened,Strap appears unfastened,20.99,synthetic_prototype_benchmark
+SC-0374,rider_063,daylight,open_face,Strap appears fastened,Strap appears fastened,22.74,synthetic_prototype_benchmark
+SC-0375,rider_063,daylight,full_face,Verification uncertain,Verification uncertain,20.97,synthetic_prototype_benchmark
+SC-0376,rider_063,overcast,full_face,Strap not visible,Strap not visible,30.15,synthetic_prototype_benchmark
+SC-0377,rider_063,overcast,full_face,Strap appears unfastened,Strap appears unfastened,18.39,synthetic_prototype_benchmark
+SC-0378,rider_063,daylight,open_face,Strap appears fastened,Strap appears fastened,27.44,synthetic_prototype_benchmark
+SC-0379,rider_064,daylight,full_face,Strap appears unfastened,Strap appears unfastened,25.03,synthetic_prototype_benchmark
+SC-0380,rider_064,daylight,full_face,Strap appears unfastened,Strap appears unfastened,21.94,synthetic_prototype_benchmark
+SC-0381,rider_064,daylight,full_face,Strap appears unfastened,Strap appears unfastened,23.75,synthetic_prototype_benchmark
+SC-0382,rider_064,low_light,half_shell,Strap appears fastened,Strap appears fastened,28.82,synthetic_prototype_benchmark
+SC-0383,rider_064,indoor,full_face,Strap appears fastened,Strap appears fastened,30.53,synthetic_prototype_benchmark
+SC-0384,rider_064,daylight,full_face,Strap not visible,Strap not visible,28.37,synthetic_prototype_benchmark
+SC-0385,rider_065,daylight,full_face,Strap appears fastened,Strap appears fastened,19.26,synthetic_prototype_benchmark
+SC-0386,rider_065,daylight,open_face,Strap appears unfastened,Verification uncertain,25.65,synthetic_prototype_benchmark
+SC-0387,rider_065,low_light,open_face,Verification uncertain,Verification uncertain,16.49,synthetic_prototype_benchmark
+SC-0388,rider_065,daylight,half_shell,Strap appears fastened,Strap appears unfastened,28.99,synthetic_prototype_benchmark
+SC-0389,rider_065,daylight,full_face,Verification uncertain,Verification uncertain,26.99,synthetic_prototype_benchmark
+SC-0390,rider_065,overcast,full_face,Strap appears fastened,Strap appears fastened,13.98,synthetic_prototype_benchmark
+SC-0391,rider_066,daylight,full_face,Strap appears unfastened,Strap appears unfastened,24.98,synthetic_prototype_benchmark
+SC-0392,rider_066,daylight,half_shell,Verification uncertain,Strap not visible,21.89,synthetic_prototype_benchmark
+SC-0393,rider_066,indoor,full_face,Strap appears fastened,Strap appears fastened,25.48,synthetic_prototype_benchmark
+SC-0394,rider_066,daylight,full_face,Strap not visible,Strap not visible,22.8,synthetic_prototype_benchmark
+SC-0395,rider_066,indoor,open_face,Strap appears fastened,Strap appears fastened,25.39,synthetic_prototype_benchmark
+SC-0396,rider_066,indoor,full_face,Strap appears fastened,Strap appears fastened,23.96,synthetic_prototype_benchmark
+SC-0397,rider_067,indoor,open_face,Strap appears fastened,Strap appears fastened,29.37,synthetic_prototype_benchmark
+SC-0398,rider_067,overcast,open_face,Strap appears fastened,Strap appears fastened,26.26,synthetic_prototype_benchmark
+SC-0399,rider_067,indoor,full_face,Strap appears fastened,Strap appears fastened,24.29,synthetic_prototype_benchmark
+SC-0400,rider_067,daylight,full_face,Strap appears fastened,Strap appears fastened,24.83,synthetic_prototype_benchmark
+SC-0401,rider_067,overcast,half_shell,Strap appears unfastened,Strap appears unfastened,27.52,synthetic_prototype_benchmark
+SC-0402,rider_067,indoor,full_face,Strap appears unfastened,Strap appears unfastened,22.67,synthetic_prototype_benchmark
+SC-0403,rider_068,daylight,full_face,Strap not visible,Verification uncertain,17.91,synthetic_prototype_benchmark
+SC-0404,rider_068,low_light,open_face,Strap appears fastened,Strap appears fastened,28.5,synthetic_prototype_benchmark
+SC-0405,rider_068,daylight,full_face,Strap appears unfastened,Strap appears unfastened,23.92,synthetic_prototype_benchmark
+SC-0406,rider_068,daylight,half_shell,Strap appears fastened,Strap appears fastened,20.86,synthetic_prototype_benchmark
+SC-0407,rider_068,low_light,full_face,Strap appears unfastened,Strap appears unfastened,22.21,synthetic_prototype_benchmark
+SC-0408,rider_068,overcast,open_face,Strap appears fastened,Strap appears fastened,32.1,synthetic_prototype_benchmark
+SC-0409,rider_069,overcast,half_shell,Strap appears fastened,Strap appears fastened,23.89,synthetic_prototype_benchmark
+SC-0410,rider_069,daylight,half_shell,Strap appears unfastened,Strap appears unfastened,29.23,synthetic_prototype_benchmark
+SC-0411,rider_069,daylight,full_face,Strap appears unfastened,Strap appears unfastened,24.14,synthetic_prototype_benchmark
+SC-0412,rider_069,daylight,open_face,Verification uncertain,Verification uncertain,26.86,synthetic_prototype_benchmark
+SC-0413,rider_069,indoor,open_face,Verification uncertain,Verification uncertain,26.91,synthetic_prototype_benchmark
+SC-0414,rider_069,low_light,full_face,Strap appears fastened,Verification uncertain,31.39,synthetic_prototype_benchmark
+SC-0415,rider_070,low_light,full_face,Strap appears fastened,Verification uncertain,33.49,synthetic_prototype_benchmark
+SC-0416,rider_070,overcast,half_shell,Strap not visible,Strap not visible,29.79,synthetic_prototype_benchmark
+SC-0417,rider_070,daylight,half_shell,Strap appears fastened,Strap appears unfastened,23.89,synthetic_prototype_benchmark
+SC-0418,rider_070,low_light,full_face,Strap appears unfastened,Strap appears unfastened,24.07,synthetic_prototype_benchmark
+SC-0419,rider_070,daylight,full_face,Strap appears fastened,Strap appears fastened,25.86,synthetic_prototype_benchmark
+SC-0420,rider_070,low_light,full_face,Strap not visible,Verification uncertain,17.82,synthetic_prototype_benchmark
+SC-0421,rider_071,daylight,full_face,Strap appears unfastened,Strap appears unfastened,25.26,synthetic_prototype_benchmark
+SC-0422,rider_071,low_light,half_shell,Strap appears fastened,Strap appears fastened,24.72,synthetic_prototype_benchmark
+SC-0423,rider_071,overcast,full_face,Strap appears fastened,Strap appears fastened,31.43,synthetic_prototype_benchmark
+SC-0424,rider_071,daylight,full_face,Strap appears fastened,Strap appears fastened,16.12,synthetic_prototype_benchmark
+SC-0425,rider_071,daylight,open_face,Strap not visible,Strap not visible,21.95,synthetic_prototype_benchmark
+SC-0426,rider_071,low_light,full_face,Strap not visible,Verification uncertain,22.59,synthetic_prototype_benchmark
+SC-0427,rider_072,daylight,full_face,Strap appears fastened,Strap appears fastened,22.04,synthetic_prototype_benchmark
+SC-0428,rider_072,low_light,full_face,Strap appears unfastened,Strap appears unfastened,28.85,synthetic_prototype_benchmark
+SC-0429,rider_072,overcast,full_face,Verification uncertain,Verification uncertain,25.13,synthetic_prototype_benchmark
+SC-0430,rider_072,low_light,half_shell,Strap not visible,Verification uncertain,28.19,synthetic_prototype_benchmark
+SC-0431,rider_072,daylight,open_face,Strap appears fastened,Strap appears fastened,29.01,synthetic_prototype_benchmark
+SC-0432,rider_072,daylight,open_face,Strap appears fastened,Strap appears fastened,26.05,synthetic_prototype_benchmark
+SC-0433,rider_073,daylight,full_face,Strap appears unfastened,Strap appears unfastened,22.26,synthetic_prototype_benchmark
+SC-0434,rider_073,overcast,full_face,Strap not visible,Strap not visible,30.35,synthetic_prototype_benchmark
+SC-0435,rider_073,daylight,full_face,Verification uncertain,Strap not visible,20.85,synthetic_prototype_benchmark
+SC-0436,rider_073,daylight,full_face,Strap appears fastened,Strap appears fastened,15.34,synthetic_prototype_benchmark
+SC-0437,rider_073,low_light,full_face,Strap appears fastened,Verification uncertain,30.41,synthetic_prototype_benchmark
+SC-0438,rider_073,daylight,half_shell,Strap appears fastened,Verification uncertain,20.98,synthetic_prototype_benchmark
+SC-0439,rider_074,low_light,half_shell,Strap appears fastened,Verification uncertain,31.93,synthetic_prototype_benchmark
+SC-0440,rider_074,daylight,open_face,Strap appears unfastened,Strap appears unfastened,20.5,synthetic_prototype_benchmark
+SC-0441,rider_074,overcast,full_face,Strap not visible,Strap not visible,18.83,synthetic_prototype_benchmark
+SC-0442,rider_074,daylight,full_face,Strap appears fastened,Strap appears fastened,36.34,synthetic_prototype_benchmark
+SC-0443,rider_074,low_light,full_face,Strap not visible,Verification uncertain,30.34,synthetic_prototype_benchmark
+SC-0444,rider_074,indoor,open_face,Strap appears unfastened,Strap appears fastened,29.6,synthetic_prototype_benchmark
+SC-0445,rider_075,low_light,open_face,Strap appears fastened,Verification uncertain,23.31,synthetic_prototype_benchmark
+SC-0446,rider_075,low_light,full_face,Verification uncertain,Verification uncertain,22.21,synthetic_prototype_benchmark
+SC-0447,rider_075,indoor,open_face,Strap appears unfastened,Strap appears unfastened,29.33,synthetic_prototype_benchmark
+SC-0448,rider_075,overcast,full_face,Verification uncertain,Verification uncertain,35.86,synthetic_prototype_benchmark
+SC-0449,rider_075,daylight,open_face,Strap appears fastened,Strap appears fastened,18.86,synthetic_prototype_benchmark
+SC-0450,rider_075,daylight,half_shell,Strap appears fastened,Strap appears fastened,27.46,synthetic_prototype_benchmark
+SC-0451,rider_076,daylight,open_face,Strap appears fastened,Strap appears fastened,21.97,synthetic_prototype_benchmark
+SC-0452,rider_076,indoor,full_face,Strap appears fastened,Strap appears fastened,14.34,synthetic_prototype_benchmark
+SC-0453,rider_076,low_light,full_face,Verification uncertain,Verification uncertain,25.29,synthetic_prototype_benchmark
+SC-0454,rider_076,daylight,full_face,Strap appears unfastened,Strap appears unfastened,21.6,synthetic_prototype_benchmark
+SC-0455,rider_076,daylight,half_shell,Strap appears unfastened,Strap appears unfastened,26.34,synthetic_prototype_benchmark
+SC-0456,rider_076,overcast,open_face,Strap not visible,Verification uncertain,29.92,synthetic_prototype_benchmark
+SC-0457,rider_077,overcast,full_face,Strap appears unfastened,Strap appears unfastened,22.31,synthetic_prototype_benchmark
+SC-0458,rider_077,overcast,full_face,Strap appears fastened,Strap appears fastened,14.29,synthetic_prototype_benchmark
+SC-0459,rider_077,overcast,full_face,Strap appears fastened,Strap appears fastened,29.89,synthetic_prototype_benchmark
+SC-0460,rider_077,daylight,full_face,Strap appears fastened,Strap appears fastened,19.79,synthetic_prototype_benchmark
+SC-0461,rider_077,low_light,open_face,Verification uncertain,Verification uncertain,24.95,synthetic_prototype_benchmark
+SC-0462,rider_077,overcast,half_shell,Strap not visible,Strap not visible,22.89,synthetic_prototype_benchmark
+SC-0463,rider_078,daylight,open_face,Strap appears fastened,Strap appears fastened,24.09,synthetic_prototype_benchmark
+SC-0464,rider_078,daylight,half_shell,Strap appears fastened,Strap appears fastened,21.84,synthetic_prototype_benchmark
+SC-0465,rider_078,indoor,full_face,Strap appears fastened,Strap appears fastened,27.05,synthetic_prototype_benchmark
+SC-0466,rider_078,overcast,open_face,Strap not visible,Strap not visible,18.61,synthetic_prototype_benchmark
+SC-0467,rider_078,overcast,open_face,Strap appears fastened,Strap appears fastened,27.25,synthetic_prototype_benchmark
+SC-0468,rider_078,low_light,full_face,Strap appears unfastened,Strap appears unfastened,22.4,synthetic_prototype_benchmark
+SC-0469,rider_079,low_light,full_face,Strap appears unfastened,Verification uncertain,31.72,synthetic_prototype_benchmark
+SC-0470,rider_079,indoor,open_face,Strap not visible,Strap not visible,28.77,synthetic_prototype_benchmark
+SC-0471,rider_079,daylight,full_face,Verification uncertain,Verification uncertain,23.8,synthetic_prototype_benchmark
+SC-0472,rider_079,low_light,open_face,Strap appears fastened,Strap appears fastened,24.78,synthetic_prototype_benchmark
+SC-0473,rider_079,overcast,full_face,Strap appears fastened,Strap appears fastened,27.37,synthetic_prototype_benchmark
+SC-0474,rider_079,indoor,open_face,Strap appears fastened,Strap appears fastened,26.89,synthetic_prototype_benchmark
+SC-0475,rider_080,daylight,full_face,Strap not visible,Strap not visible,30.27,synthetic_prototype_benchmark
+SC-0476,rider_080,overcast,half_shell,Strap appears unfastened,Strap appears unfastened,21.04,synthetic_prototype_benchmark
+SC-0477,rider_080,daylight,open_face,Strap appears fastened,Strap appears fastened,18.95,synthetic_prototype_benchmark
+SC-0478,rider_080,overcast,open_face,Strap appears fastened,Strap appears fastened,23.26,synthetic_prototype_benchmark
+SC-0479,rider_080,indoor,full_face,Strap appears fastened,Strap appears fastened,26.04,synthetic_prototype_benchmark
+SC-0480,rider_080,low_light,full_face,Strap appears fastened,Verification uncertain,20.36,synthetic_prototype_benchmark
+SC-0481,rider_081,indoor,full_face,Strap appears fastened,Strap appears fastened,19.16,synthetic_prototype_benchmark
+SC-0482,rider_081,daylight,full_face,Strap appears fastened,Strap appears fastened,23.6,synthetic_prototype_benchmark
+SC-0483,rider_081,daylight,open_face,Strap appears unfastened,Strap appears unfastened,27.55,synthetic_prototype_benchmark
+SC-0484,rider_081,indoor,full_face,Verification uncertain,Verification uncertain,26.49,synthetic_prototype_benchmark
+SC-0485,rider_081,overcast,full_face,Strap appears fastened,Strap appears fastened,21.31,synthetic_prototype_benchmark
+SC-0486,rider_081,daylight,full_face,Strap appears fastened,Strap appears fastened,26.0,synthetic_prototype_benchmark
+SC-0487,rider_082,low_light,full_face,Strap appears fastened,Strap appears unfastened,25.34,synthetic_prototype_benchmark
+SC-0488,rider_082,daylight,half_shell,Strap not visible,Strap not visible,26.79,synthetic_prototype_benchmark
+SC-0489,rider_082,daylight,full_face,Strap appears fastened,Strap appears fastened,26.86,synthetic_prototype_benchmark
+SC-0490,rider_082,indoor,full_face,Strap appears unfastened,Strap appears unfastened,31.18,synthetic_prototype_benchmark
+SC-0491,rider_082,low_light,open_face,Strap appears fastened,Strap appears fastened,17.54,synthetic_prototype_benchmark
+SC-0492,rider_082,low_light,full_face,Strap appears fastened,Strap appears fastened,25.42,synthetic_prototype_benchmark
+SC-0493,rider_083,overcast,half_shell,Strap appears fastened,Strap appears fastened,28.64,synthetic_prototype_benchmark
+SC-0494,rider_083,daylight,full_face,Strap appears fastened,Strap appears fastened,23.14,synthetic_prototype_benchmark
+SC-0495,rider_083,overcast,open_face,Strap appears unfastened,Strap appears unfastened,16.43,synthetic_prototype_benchmark
+SC-0496,rider_083,overcast,half_shell,Strap not visible,Strap not visible,30.77,synthetic_prototype_benchmark
+SC-0497,rider_083,indoor,open_face,Strap appears unfastened,Strap appears unfastened,22.2,synthetic_prototype_benchmark
+SC-0498,rider_083,overcast,full_face,Strap appears fastened,Strap appears fastened,22.88,synthetic_prototype_benchmark
+SC-0499,rider_084,daylight,open_face,Strap appears fastened,Strap appears fastened,23.74,synthetic_prototype_benchmark
+SC-0500,rider_084,indoor,open_face,Verification uncertain,Verification uncertain,24.62,synthetic_prototype_benchmark
+SC-0501,rider_084,daylight,full_face,Strap appears unfastened,Strap appears unfastened,20.37,synthetic_prototype_benchmark
+SC-0502,rider_084,low_light,half_shell,Strap appears unfastened,Strap appears unfastened,24.99,synthetic_prototype_benchmark
+SC-0503,rider_084,daylight,full_face,Strap appears unfastened,Strap appears unfastened,31.87,synthetic_prototype_benchmark
+SC-0504,rider_084,indoor,full_face,Strap appears unfastened,Strap appears unfastened,21.22,synthetic_prototype_benchmark
+SC-0505,rider_085,daylight,full_face,Strap appears fastened,Verification uncertain,26.26,synthetic_prototype_benchmark
+SC-0506,rider_085,daylight,full_face,Strap appears fastened,Strap appears fastened,28.56,synthetic_prototype_benchmark
+SC-0507,rider_085,low_light,full_face,Strap appears unfastened,Strap appears unfastened,19.15,synthetic_prototype_benchmark
+SC-0508,rider_085,indoor,full_face,Strap appears fastened,Strap appears fastened,15.23,synthetic_prototype_benchmark
+SC-0509,rider_085,overcast,open_face,Strap appears unfastened,Strap appears unfastened,29.52,synthetic_prototype_benchmark
+SC-0510,rider_085,daylight,half_shell,Strap appears fastened,Strap appears fastened,21.56,synthetic_prototype_benchmark
+SC-0511,rider_086,daylight,full_face,Strap appears fastened,Strap appears fastened,29.41,synthetic_prototype_benchmark
+SC-0512,rider_086,daylight,full_face,Strap appears fastened,Strap appears fastened,23.85,synthetic_prototype_benchmark
+SC-0513,rider_086,daylight,full_face,Strap appears fastened,Strap appears fastened,21.73,synthetic_prototype_benchmark
+SC-0514,rider_086,low_light,full_face,Strap appears unfastened,Strap appears unfastened,24.18,synthetic_prototype_benchmark
+SC-0515,rider_086,daylight,full_face,Verification uncertain,Strap not visible,22.44,synthetic_prototype_benchmark
+SC-0516,rider_086,overcast,full_face,Strap appears unfastened,Strap appears unfastened,30.29,synthetic_prototype_benchmark
+SC-0517,rider_087,daylight,full_face,Strap appears fastened,Strap appears fastened,20.68,synthetic_prototype_benchmark
+SC-0518,rider_087,overcast,full_face,Strap appears fastened,Strap appears fastened,19.2,synthetic_prototype_benchmark
+SC-0519,rider_087,overcast,half_shell,Strap appears unfastened,Strap appears unfastened,25.11,synthetic_prototype_benchmark
+SC-0520,rider_087,daylight,full_face,Strap appears fastened,Strap appears fastened,26.22,synthetic_prototype_benchmark
+SC-0521,rider_087,low_light,full_face,Strap appears fastened,Verification uncertain,25.41,synthetic_prototype_benchmark
+SC-0522,rider_087,overcast,open_face,Strap appears unfastened,Strap appears unfastened,25.74,synthetic_prototype_benchmark
+SC-0523,rider_088,daylight,open_face,Strap appears fastened,Verification uncertain,18.08,synthetic_prototype_benchmark
+SC-0524,rider_088,daylight,half_shell,Strap appears fastened,Strap appears fastened,24.2,synthetic_prototype_benchmark
+SC-0525,rider_088,indoor,open_face,Verification uncertain,Verification uncertain,25.28,synthetic_prototype_benchmark
+SC-0526,rider_088,daylight,open_face,Strap appears fastened,Strap appears fastened,26.14,synthetic_prototype_benchmark
+SC-0527,rider_088,overcast,full_face,Strap appears unfastened,Strap appears unfastened,16.82,synthetic_prototype_benchmark
+SC-0528,rider_088,daylight,full_face,Strap appears fastened,Strap appears fastened,24.36,synthetic_prototype_benchmark
+SC-0529,rider_089,daylight,full_face,Strap not visible,Strap not visible,26.88,synthetic_prototype_benchmark
+SC-0530,rider_089,low_light,full_face,Strap appears fastened,Verification uncertain,34.24,synthetic_prototype_benchmark
+SC-0531,rider_089,daylight,full_face,Strap appears fastened,Strap appears fastened,21.89,synthetic_prototype_benchmark
+SC-0532,rider_089,daylight,full_face,Strap not visible,Strap not visible,26.07,synthetic_prototype_benchmark
+SC-0533,rider_089,daylight,full_face,Strap appears fastened,Strap appears fastened,27.09,synthetic_prototype_benchmark
+SC-0534,rider_089,daylight,open_face,Strap not visible,Strap not visible,22.78,synthetic_prototype_benchmark
+SC-0535,rider_090,daylight,open_face,Strap appears fastened,Strap appears fastened,24.28,synthetic_prototype_benchmark
+SC-0536,rider_090,daylight,full_face,Strap appears unfastened,Strap appears unfastened,28.25,synthetic_prototype_benchmark
+SC-0537,rider_090,overcast,full_face,Strap appears unfastened,Verification uncertain,23.58,synthetic_prototype_benchmark
+SC-0538,rider_090,daylight,full_face,Strap not visible,Strap not visible,21.57,synthetic_prototype_benchmark
+SC-0539,rider_090,daylight,full_face,Strap appears fastened,Strap appears fastened,19.9,synthetic_prototype_benchmark
+SC-0540,rider_090,daylight,full_face,Strap appears unfastened,Verification uncertain,21.51,synthetic_prototype_benchmark
+SC-0541,rider_091,daylight,full_face,Strap appears fastened,Verification uncertain,18.84,synthetic_prototype_benchmark
+SC-0542,rider_091,overcast,full_face,Strap appears fastened,Strap appears fastened,26.44,synthetic_prototype_benchmark
+SC-0543,rider_091,overcast,full_face,Strap not visible,Verification uncertain,21.22,synthetic_prototype_benchmark
+SC-0544,rider_091,low_light,full_face,Strap appears unfastened,Verification uncertain,28.36,synthetic_prototype_benchmark
+SC-0545,rider_091,overcast,full_face,Strap appears fastened,Strap appears fastened,28.77,synthetic_prototype_benchmark
+SC-0546,rider_091,indoor,full_face,Strap not visible,Strap not visible,22.04,synthetic_prototype_benchmark
+SC-0547,rider_092,daylight,open_face,Strap not visible,Strap not visible,32.09,synthetic_prototype_benchmark
+SC-0548,rider_092,daylight,full_face,Strap appears unfastened,Strap appears unfastened,27.26,synthetic_prototype_benchmark
+SC-0549,rider_092,low_light,half_shell,Strap not visible,Verification uncertain,31.37,synthetic_prototype_benchmark
+SC-0550,rider_092,daylight,full_face,Strap appears fastened,Strap appears fastened,21.49,synthetic_prototype_benchmark
+SC-0551,rider_092,daylight,full_face,Strap appears fastened,Verification uncertain,22.49,synthetic_prototype_benchmark
+SC-0552,rider_092,indoor,full_face,Strap not visible,Strap not visible,27.48,synthetic_prototype_benchmark
+SC-0553,rider_093,daylight,full_face,Strap appears unfastened,Strap appears unfastened,21.31,synthetic_prototype_benchmark
+SC-0554,rider_093,overcast,open_face,Verification uncertain,Verification uncertain,18.53,synthetic_prototype_benchmark
+SC-0555,rider_093,daylight,half_shell,Strap appears fastened,Strap appears fastened,21.55,synthetic_prototype_benchmark
+SC-0556,rider_093,daylight,open_face,Strap appears unfastened,Strap appears unfastened,27.48,synthetic_prototype_benchmark
+SC-0557,rider_093,indoor,full_face,Verification uncertain,Verification uncertain,26.85,synthetic_prototype_benchmark
+SC-0558,rider_093,daylight,open_face,Strap appears fastened,Strap appears fastened,26.75,synthetic_prototype_benchmark
+SC-0559,rider_094,daylight,half_shell,Verification uncertain,Verification uncertain,27.55,synthetic_prototype_benchmark
+SC-0560,rider_094,indoor,half_shell,Strap appears unfastened,Strap appears unfastened,28.69,synthetic_prototype_benchmark
+SC-0561,rider_094,daylight,full_face,Strap appears fastened,Strap appears fastened,24.82,synthetic_prototype_benchmark
+SC-0562,rider_094,overcast,full_face,Strap appears fastened,Strap appears fastened,17.76,synthetic_prototype_benchmark
+SC-0563,rider_094,daylight,full_face,Verification uncertain,Verification uncertain,27.29,synthetic_prototype_benchmark
+SC-0564,rider_094,overcast,open_face,Strap appears fastened,Strap appears fastened,27.73,synthetic_prototype_benchmark
+SC-0565,rider_095,daylight,full_face,Verification uncertain,Verification uncertain,27.94,synthetic_prototype_benchmark
+SC-0566,rider_095,low_light,full_face,Strap not visible,Strap not visible,28.06,synthetic_prototype_benchmark
+SC-0567,rider_095,daylight,half_shell,Strap appears fastened,Strap appears fastened,28.18,synthetic_prototype_benchmark
+SC-0568,rider_095,low_light,full_face,Strap appears fastened,Verification uncertain,29.19,synthetic_prototype_benchmark
+SC-0569,rider_095,daylight,full_face,Strap appears unfastened,Strap appears unfastened,22.25,synthetic_prototype_benchmark
+SC-0570,rider_095,overcast,full_face,Strap appears fastened,Strap appears fastened,13.59,synthetic_prototype_benchmark
+SC-0571,rider_096,overcast,full_face,Strap appears fastened,Strap appears fastened,16.36,synthetic_prototype_benchmark
+SC-0572,rider_096,daylight,open_face,Strap appears unfastened,Verification uncertain,22.9,synthetic_prototype_benchmark
+SC-0573,rider_096,daylight,open_face,Strap appears fastened,Strap appears fastened,19.76,synthetic_prototype_benchmark
+SC-0574,rider_096,daylight,half_shell,Strap appears fastened,Strap appears fastened,18.32,synthetic_prototype_benchmark
+SC-0575,rider_096,indoor,open_face,Strap appears fastened,Strap appears fastened,34.08,synthetic_prototype_benchmark
+SC-0576,rider_096,overcast,full_face,Strap appears fastened,Strap appears fastened,18.53,synthetic_prototype_benchmark
+SC-0577,rider_097,low_light,half_shell,Strap appears unfastened,Verification uncertain,26.4,synthetic_prototype_benchmark
+SC-0578,rider_097,low_light,full_face,Strap appears fastened,Strap appears fastened,24.57,synthetic_prototype_benchmark
+SC-0579,rider_097,low_light,full_face,Verification uncertain,Verification uncertain,14.38,synthetic_prototype_benchmark
+SC-0580,rider_097,low_light,open_face,Strap not visible,Strap not visible,26.78,synthetic_prototype_benchmark
+SC-0581,rider_097,daylight,full_face,Verification uncertain,Verification uncertain,33.14,synthetic_prototype_benchmark
+SC-0582,rider_097,overcast,full_face,Strap appears unfastened,Strap appears unfastened,31.37,synthetic_prototype_benchmark
+SC-0583,rider_098,overcast,full_face,Strap appears fastened,Strap appears fastened,27.44,synthetic_prototype_benchmark
+SC-0584,rider_098,daylight,full_face,Strap appears fastened,Strap appears fastened,21.96,synthetic_prototype_benchmark
+SC-0585,rider_098,daylight,open_face,Strap appears fastened,Verification uncertain,23.08,synthetic_prototype_benchmark
+SC-0586,rider_098,overcast,open_face,Verification uncertain,Verification uncertain,30.58,synthetic_prototype_benchmark
+SC-0587,rider_098,overcast,full_face,Strap appears fastened,Strap appears fastened,28.41,synthetic_prototype_benchmark
+SC-0588,rider_098,low_light,full_face,Strap appears fastened,Verification uncertain,18.87,synthetic_prototype_benchmark
+SC-0589,rider_099,daylight,full_face,Strap appears fastened,Strap appears fastened,26.41,synthetic_prototype_benchmark
+SC-0590,rider_099,daylight,open_face,Strap appears fastened,Strap appears fastened,26.99,synthetic_prototype_benchmark
+SC-0591,rider_099,overcast,full_face,Strap appears fastened,Strap appears unfastened,24.7,synthetic_prototype_benchmark
+SC-0592,rider_099,daylight,half_shell,Strap not visible,Verification uncertain,30.11,synthetic_prototype_benchmark
+SC-0593,rider_099,low_light,full_face,Strap not visible,Verification uncertain,28.38,synthetic_prototype_benchmark
+SC-0594,rider_099,low_light,full_face,Strap not visible,Strap not visible,30.02,synthetic_prototype_benchmark
+SC-0595,rider_100,low_light,half_shell,Verification uncertain,Verification uncertain,27.91,synthetic_prototype_benchmark
+SC-0596,rider_100,daylight,open_face,Strap appears unfastened,Strap appears unfastened,24.27,synthetic_prototype_benchmark
+SC-0597,rider_100,overcast,half_shell,Verification uncertain,Verification uncertain,24.74,synthetic_prototype_benchmark
+SC-0598,rider_100,indoor,full_face,Strap appears fastened,Verification uncertain,19.74,synthetic_prototype_benchmark
+SC-0599,rider_100,indoor,full_face,Strap appears unfastened,Strap appears unfastened,31.22,synthetic_prototype_benchmark
+SC-0600,rider_100,daylight,half_shell,Strap appears fastened,Strap appears fastened,20.12,synthetic_prototype_benchmark
+SC-0601,rider_101,daylight,full_face,Strap appears fastened,Verification uncertain,21.51,synthetic_prototype_benchmark
+SC-0602,rider_101,daylight,full_face,Strap appears unfastened,Strap appears unfastened,19.37,synthetic_prototype_benchmark
+SC-0603,rider_101,low_light,full_face,Strap appears unfastened,Strap appears unfastened,24.27,synthetic_prototype_benchmark
+SC-0604,rider_101,daylight,open_face,Verification uncertain,Strap not visible,29.5,synthetic_prototype_benchmark
+SC-0605,rider_101,daylight,full_face,Strap appears fastened,Strap appears fastened,24.84,synthetic_prototype_benchmark
+SC-0606,rider_101,daylight,full_face,Strap appears fastened,Strap appears fastened,21.71,synthetic_prototype_benchmark
+SC-0607,rider_102,daylight,half_shell,Strap not visible,Strap not visible,27.34,synthetic_prototype_benchmark
+SC-0608,rider_102,daylight,full_face,Strap appears unfastened,Strap appears unfastened,27.44,synthetic_prototype_benchmark
+SC-0609,rider_102,overcast,half_shell,Verification uncertain,Verification uncertain,21.36,synthetic_prototype_benchmark
+SC-0610,rider_102,low_light,full_face,Verification uncertain,Verification uncertain,23.78,synthetic_prototype_benchmark
+SC-0611,rider_102,daylight,half_shell,Strap appears unfastened,Strap appears unfastened,20.09,synthetic_prototype_benchmark
+SC-0612,rider_102,indoor,full_face,Strap appears unfastened,Strap appears unfastened,25.79,synthetic_prototype_benchmark
+SC-0613,rider_103,overcast,full_face,Strap not visible,Strap not visible,19.31,synthetic_prototype_benchmark
+SC-0614,rider_103,daylight,open_face,Strap appears fastened,Strap appears fastened,25.1,synthetic_prototype_benchmark
+SC-0615,rider_103,overcast,open_face,Strap appears unfastened,Strap appears unfastened,18.21,synthetic_prototype_benchmark
+SC-0616,rider_103,daylight,half_shell,Strap appears unfastened,Verification uncertain,20.67,synthetic_prototype_benchmark
+SC-0617,rider_103,daylight,open_face,Strap appears unfastened,Strap appears fastened,21.93,synthetic_prototype_benchmark
+SC-0618,rider_103,daylight,half_shell,Strap appears unfastened,Strap appears unfastened,24.99,synthetic_prototype_benchmark
+SC-0619,rider_104,indoor,full_face,Strap appears unfastened,Strap appears unfastened,18.93,synthetic_prototype_benchmark
+SC-0620,rider_104,overcast,open_face,Strap appears fastened,Strap appears fastened,25.42,synthetic_prototype_benchmark
+SC-0621,rider_104,overcast,full_face,Strap appears unfastened,Verification uncertain,15.39,synthetic_prototype_benchmark
+SC-0622,rider_104,overcast,open_face,Strap appears fastened,Strap appears fastened,18.14,synthetic_prototype_benchmark
+SC-0623,rider_104,low_light,open_face,Strap appears fastened,Strap appears fastened,21.2,synthetic_prototype_benchmark
+SC-0624,rider_104,indoor,full_face,Verification uncertain,Verification uncertain,25.76,synthetic_prototype_benchmark
+SC-0625,rider_105,daylight,open_face,Verification uncertain,Verification uncertain,25.2,synthetic_prototype_benchmark
+SC-0626,rider_105,daylight,open_face,Strap appears fastened,Strap appears fastened,30.38,synthetic_prototype_benchmark
+SC-0627,rider_105,low_light,full_face,Strap appears fastened,Verification uncertain,22.75,synthetic_prototype_benchmark
+SC-0628,rider_105,indoor,half_shell,Strap appears fastened,Strap appears fastened,25.45,synthetic_prototype_benchmark
+SC-0629,rider_105,indoor,full_face,Strap appears fastened,Strap appears fastened,25.74,synthetic_prototype_benchmark
+SC-0630,rider_105,overcast,full_face,Strap not visible,Strap not visible,26.84,synthetic_prototype_benchmark
+SC-0631,rider_106,daylight,full_face,Strap appears unfastened,Strap appears unfastened,23.21,synthetic_prototype_benchmark
+SC-0632,rider_106,daylight,open_face,Strap not visible,Verification uncertain,25.08,synthetic_prototype_benchmark
+SC-0633,rider_106,low_light,full_face,Verification uncertain,Verification uncertain,22.07,synthetic_prototype_benchmark
+SC-0634,rider_106,daylight,full_face,Strap appears unfastened,Strap appears unfastened,17.59,synthetic_prototype_benchmark
+SC-0635,rider_106,daylight,open_face,Strap appears unfastened,Strap appears unfastened,18.4,synthetic_prototype_benchmark
+SC-0636,rider_106,daylight,full_face,Strap appears unfastened,Strap appears unfastened,21.02,synthetic_prototype_benchmark
+SC-0637,rider_107,overcast,full_face,Strap appears unfastened,Strap appears unfastened,15.92,synthetic_prototype_benchmark
+SC-0638,rider_107,daylight,open_face,Verification uncertain,Verification uncertain,26.06,synthetic_prototype_benchmark
+SC-0639,rider_107,daylight,half_shell,Strap appears fastened,Strap appears fastened,23.74,synthetic_prototype_benchmark
+SC-0640,rider_107,overcast,half_shell,Strap not visible,Strap not visible,24.71,synthetic_prototype_benchmark
+SC-0641,rider_107,overcast,full_face,Strap appears unfastened,Strap appears unfastened,20.37,synthetic_prototype_benchmark
+SC-0642,rider_107,daylight,full_face,Verification uncertain,Verification uncertain,27.16,synthetic_prototype_benchmark
+SC-0643,rider_108,indoor,full_face,Strap appears unfastened,Strap appears unfastened,24.3,synthetic_prototype_benchmark
+SC-0644,rider_108,overcast,open_face,Strap appears fastened,Strap appears fastened,18.51,synthetic_prototype_benchmark
+SC-0645,rider_108,low_light,half_shell,Strap appears unfastened,Strap appears unfastened,25.08,synthetic_prototype_benchmark
+SC-0646,rider_108,daylight,full_face,Strap appears fastened,Strap appears fastened,29.12,synthetic_prototype_benchmark
+SC-0647,rider_108,overcast,full_face,Strap appears fastened,Strap appears unfastened,17.41,synthetic_prototype_benchmark
+SC-0648,rider_108,daylight,open_face,Strap appears fastened,Strap appears fastened,32.85,synthetic_prototype_benchmark
+SC-0649,rider_109,daylight,open_face,Verification uncertain,Verification uncertain,26.65,synthetic_prototype_benchmark
+SC-0650,rider_109,daylight,full_face,Strap appears unfastened,Strap appears unfastened,21.18,synthetic_prototype_benchmark
+SC-0651,rider_109,daylight,open_face,Strap appears fastened,Strap appears fastened,23.47,synthetic_prototype_benchmark
+SC-0652,rider_109,overcast,open_face,Strap appears fastened,Strap appears fastened,32.82,synthetic_prototype_benchmark
+SC-0653,rider_109,overcast,full_face,Strap appears unfastened,Strap appears unfastened,22.12,synthetic_prototype_benchmark
+SC-0654,rider_109,indoor,open_face,Strap appears fastened,Strap appears fastened,30.12,synthetic_prototype_benchmark
+SC-0655,rider_110,daylight,open_face,Verification uncertain,Verification uncertain,31.26,synthetic_prototype_benchmark
+SC-0656,rider_110,low_light,open_face,Strap not visible,Strap not visible,21.2,synthetic_prototype_benchmark
+SC-0657,rider_110,overcast,full_face,Strap appears unfastened,Strap appears unfastened,21.88,synthetic_prototype_benchmark
+SC-0658,rider_110,low_light,half_shell,Strap appears fastened,Strap appears fastened,21.62,synthetic_prototype_benchmark
+SC-0659,rider_110,daylight,half_shell,Strap appears fastened,Strap appears fastened,22.63,synthetic_prototype_benchmark
+SC-0660,rider_110,overcast,full_face,Strap appears fastened,Strap appears fastened,32.85,synthetic_prototype_benchmark
+SC-0661,rider_111,overcast,full_face,Strap appears fastened,Verification uncertain,24.32,synthetic_prototype_benchmark
+SC-0662,rider_111,indoor,full_face,Strap appears fastened,Strap appears fastened,19.02,synthetic_prototype_benchmark
+SC-0663,rider_111,daylight,open_face,Strap appears unfastened,Strap appears unfastened,27.36,synthetic_prototype_benchmark
+SC-0664,rider_111,daylight,open_face,Verification uncertain,Verification uncertain,22.29,synthetic_prototype_benchmark
+SC-0665,rider_111,daylight,full_face,Strap appears unfastened,Strap appears unfastened,24.71,synthetic_prototype_benchmark
+SC-0666,rider_111,overcast,full_face,Strap appears fastened,Strap appears fastened,32.12,synthetic_prototype_benchmark
+SC-0667,rider_112,low_light,half_shell,Strap appears fastened,Verification uncertain,25.87,synthetic_prototype_benchmark
+SC-0668,rider_112,overcast,open_face,Strap appears fastened,Strap appears fastened,27.02,synthetic_prototype_benchmark
+SC-0669,rider_112,low_light,half_shell,Strap appears unfastened,Strap appears unfastened,23.61,synthetic_prototype_benchmark
+SC-0670,rider_112,overcast,full_face,Strap appears fastened,Strap appears fastened,25.36,synthetic_prototype_benchmark
+SC-0671,rider_112,low_light,full_face,Strap appears fastened,Verification uncertain,25.78,synthetic_prototype_benchmark
+SC-0672,rider_112,low_light,full_face,Strap not visible,Verification uncertain,27.5,synthetic_prototype_benchmark
+SC-0673,rider_113,daylight,full_face,Verification uncertain,Verification uncertain,28.28,synthetic_prototype_benchmark
+SC-0674,rider_113,low_light,open_face,Strap appears fastened,Strap appears fastened,27.53,synthetic_prototype_benchmark
+SC-0675,rider_113,indoor,full_face,Verification uncertain,Verification uncertain,24.55,synthetic_prototype_benchmark
+SC-0676,rider_113,daylight,full_face,Strap appears fastened,Strap appears fastened,22.62,synthetic_prototype_benchmark
+SC-0677,rider_113,daylight,full_face,Strap appears fastened,Strap appears fastened,28.57,synthetic_prototype_benchmark
+SC-0678,rider_113,low_light,open_face,Strap appears fastened,Verification uncertain,29.35,synthetic_prototype_benchmark
+SC-0679,rider_114,daylight,open_face,Verification uncertain,Verification uncertain,25.77,synthetic_prototype_benchmark
+SC-0680,rider_114,daylight,full_face,Strap appears fastened,Strap appears fastened,21.02,synthetic_prototype_benchmark
+SC-0681,rider_114,daylight,open_face,Strap appears fastened,Strap appears fastened,23.12,synthetic_prototype_benchmark
+SC-0682,rider_114,indoor,half_shell,Strap appears fastened,Strap appears fastened,21.44,synthetic_prototype_benchmark
+SC-0683,rider_114,overcast,half_shell,Strap appears unfastened,Strap appears unfastened,23.25,synthetic_prototype_benchmark
+SC-0684,rider_114,daylight,half_shell,Strap appears unfastened,Strap appears unfastened,27.89,synthetic_prototype_benchmark
+SC-0685,rider_115,daylight,open_face,Strap appears unfastened,Strap appears unfastened,25.48,synthetic_prototype_benchmark
+SC-0686,rider_115,overcast,full_face,Strap appears unfastened,Verification uncertain,29.92,synthetic_prototype_benchmark
+SC-0687,rider_115,daylight,open_face,Strap not visible,Strap not visible,30.39,synthetic_prototype_benchmark
+SC-0688,rider_115,overcast,open_face,Strap appears fastened,Strap appears fastened,21.4,synthetic_prototype_benchmark
+SC-0689,rider_115,indoor,full_face,Strap appears fastened,Strap appears fastened,20.94,synthetic_prototype_benchmark
+SC-0690,rider_115,low_light,full_face,Strap appears unfastened,Strap appears unfastened,25.3,synthetic_prototype_benchmark
+SC-0691,rider_116,daylight,open_face,Strap appears fastened,Strap appears fastened,23.86,synthetic_prototype_benchmark
+SC-0692,rider_116,low_light,half_shell,Strap appears unfastened,Verification uncertain,29.47,synthetic_prototype_benchmark
+SC-0693,rider_116,daylight,open_face,Strap appears unfastened,Strap appears unfastened,21.46,synthetic_prototype_benchmark
+SC-0694,rider_116,indoor,full_face,Strap appears unfastened,Strap appears fastened,26.23,synthetic_prototype_benchmark
+SC-0695,rider_116,indoor,full_face,Strap appears fastened,Strap appears fastened,22.36,synthetic_prototype_benchmark
+SC-0696,rider_116,daylight,open_face,Strap appears fastened,Strap appears fastened,19.48,synthetic_prototype_benchmark
+SC-0697,rider_117,overcast,full_face,Strap not visible,Strap not visible,20.65,synthetic_prototype_benchmark
+SC-0698,rider_117,daylight,half_shell,Verification uncertain,Verification uncertain,30.97,synthetic_prototype_benchmark
+SC-0699,rider_117,daylight,open_face,Strap appears unfastened,Strap appears unfastened,18.81,synthetic_prototype_benchmark
+SC-0700,rider_117,overcast,open_face,Strap not visible,Strap not visible,22.64,synthetic_prototype_benchmark
+SC-0701,rider_117,overcast,full_face,Strap not visible,Strap not visible,27.49,synthetic_prototype_benchmark
+SC-0702,rider_117,indoor,full_face,Strap not visible,Strap not visible,24.91,synthetic_prototype_benchmark
+SC-0703,rider_118,low_light,open_face,Strap appears fastened,Verification uncertain,24.02,synthetic_prototype_benchmark
+SC-0704,rider_118,overcast,open_face,Strap appears fastened,Strap appears fastened,18.23,synthetic_prototype_benchmark
+SC-0705,rider_118,daylight,full_face,Strap appears unfastened,Strap appears unfastened,16.94,synthetic_prototype_benchmark
+SC-0706,rider_118,daylight,half_shell,Verification uncertain,Verification uncertain,20.03,synthetic_prototype_benchmark
+SC-0707,rider_118,low_light,full_face,Strap appears fastened,Verification uncertain,22.23,synthetic_prototype_benchmark
+SC-0708,rider_118,indoor,half_shell,Strap not visible,Strap not visible,28.57,synthetic_prototype_benchmark
+SC-0709,rider_119,daylight,full_face,Strap appears fastened,Strap appears fastened,30.87,synthetic_prototype_benchmark
+SC-0710,rider_119,daylight,half_shell,Strap appears unfastened,Strap appears unfastened,25.06,synthetic_prototype_benchmark
+SC-0711,rider_119,overcast,open_face,Strap appears fastened,Strap appears fastened,28.77,synthetic_prototype_benchmark
+SC-0712,rider_119,overcast,full_face,Strap appears fastened,Strap appears fastened,34.59,synthetic_prototype_benchmark
+SC-0713,rider_119,daylight,half_shell,Strap appears fastened,Verification uncertain,28.43,synthetic_prototype_benchmark
+SC-0714,rider_119,daylight,open_face,Strap not visible,Strap not visible,29.7,synthetic_prototype_benchmark
+SC-0715,rider_120,overcast,open_face,Strap appears fastened,Strap appears fastened,28.71,synthetic_prototype_benchmark
+SC-0716,rider_120,daylight,full_face,Strap appears unfastened,Strap appears unfastened,29.4,synthetic_prototype_benchmark
+SC-0717,rider_120,low_light,full_face,Strap appears unfastened,Strap appears unfastened,18.03,synthetic_prototype_benchmark
+SC-0718,rider_120,low_light,half_shell,Strap appears fastened,Verification uncertain,15.32,synthetic_prototype_benchmark
+SC-0719,rider_120,overcast,full_face,Strap appears fastened,Strap appears fastened,24.55,synthetic_prototype_benchmark
+SC-0720,rider_120,indoor,half_shell,Strap not visible,Strap not visible,22.68,synthetic_prototype_benchmark
+SC-0721,rider_121,overcast,full_face,Strap appears fastened,Strap appears fastened,21.17,synthetic_prototype_benchmark
+SC-0722,rider_121,overcast,full_face,Strap appears fastened,Strap appears unfastened,23.04,synthetic_prototype_benchmark
+SC-0723,rider_121,low_light,half_shell,Strap appears unfastened,Strap appears unfastened,20.74,synthetic_prototype_benchmark
+SC-0724,rider_121,overcast,full_face,Verification uncertain,Verification uncertain,27.21,synthetic_prototype_benchmark
+SC-0725,rider_121,overcast,half_shell,Strap appears fastened,Strap appears fastened,27.81,synthetic_prototype_benchmark
+SC-0726,rider_121,overcast,full_face,Strap not visible,Strap not visible,26.57,synthetic_prototype_benchmark
+SC-0727,rider_122,indoor,open_face,Strap not visible,Strap not visible,22.37,synthetic_prototype_benchmark
+SC-0728,rider_122,overcast,half_shell,Strap appears fastened,Strap appears fastened,23.06,synthetic_prototype_benchmark
+SC-0729,rider_122,daylight,full_face,Strap appears unfastened,Strap appears unfastened,31.92,synthetic_prototype_benchmark
+SC-0730,rider_122,daylight,full_face,Strap not visible,Strap not visible,18.26,synthetic_prototype_benchmark
+SC-0731,rider_122,indoor,full_face,Strap appears fastened,Strap appears fastened,32.7,synthetic_prototype_benchmark
+SC-0732,rider_122,overcast,full_face,Strap appears fastened,Strap appears unfastened,22.0,synthetic_prototype_benchmark
+SC-0733,rider_123,daylight,open_face,Strap appears unfastened,Strap appears unfastened,23.45,synthetic_prototype_benchmark
+SC-0734,rider_123,indoor,full_face,Strap not visible,Strap not visible,31.06,synthetic_prototype_benchmark
+SC-0735,rider_123,daylight,half_shell,Strap appears fastened,Strap appears fastened,25.21,synthetic_prototype_benchmark
+SC-0736,rider_123,daylight,full_face,Strap appears fastened,Strap appears fastened,27.29,synthetic_prototype_benchmark
+SC-0737,rider_123,overcast,half_shell,Strap appears unfastened,Strap appears unfastened,12.38,synthetic_prototype_benchmark
+SC-0738,rider_123,overcast,open_face,Verification uncertain,Verification uncertain,30.61,synthetic_prototype_benchmark
+SC-0739,rider_124,daylight,half_shell,Strap appears fastened,Strap appears fastened,29.27,synthetic_prototype_benchmark
+SC-0740,rider_124,low_light,full_face,Strap appears fastened,Verification uncertain,21.66,synthetic_prototype_benchmark
+SC-0741,rider_124,overcast,full_face,Strap appears fastened,Strap appears fastened,24.42,synthetic_prototype_benchmark
+SC-0742,rider_124,overcast,open_face,Strap appears fastened,Strap appears fastened,27.72,synthetic_prototype_benchmark
+SC-0743,rider_124,daylight,open_face,Strap not visible,Strap not visible,24.94,synthetic_prototype_benchmark
+SC-0744,rider_124,overcast,full_face,Strap appears unfastened,Verification uncertain,23.14,synthetic_prototype_benchmark
+SC-0745,rider_125,low_light,full_face,Strap appears fastened,Strap appears fastened,25.49,synthetic_prototype_benchmark
+SC-0746,rider_125,low_light,full_face,Strap appears fastened,Strap appears fastened,26.24,synthetic_prototype_benchmark
+SC-0747,rider_125,daylight,full_face,Strap appears fastened,Strap appears fastened,28.46,synthetic_prototype_benchmark
+SC-0748,rider_125,overcast,open_face,Strap appears unfastened,Strap appears unfastened,25.46,synthetic_prototype_benchmark
+SC-0749,rider_125,overcast,open_face,Strap appears unfastened,Strap appears unfastened,26.21,synthetic_prototype_benchmark
+SC-0750,rider_125,daylight,full_face,Strap appears fastened,Strap appears fastened,22.92,synthetic_prototype_benchmark
+SC-0751,rider_126,daylight,open_face,Strap appears fastened,Strap appears fastened,25.61,synthetic_prototype_benchmark
+SC-0752,rider_126,daylight,full_face,Verification uncertain,Verification uncertain,23.54,synthetic_prototype_benchmark
+SC-0753,rider_126,daylight,half_shell,Strap appears unfastened,Verification uncertain,29.63,synthetic_prototype_benchmark
+SC-0754,rider_126,indoor,open_face,Strap appears fastened,Verification uncertain,24.14,synthetic_prototype_benchmark
+SC-0755,rider_126,overcast,full_face,Strap not visible,Strap not visible,28.32,synthetic_prototype_benchmark
+SC-0756,rider_126,indoor,full_face,Strap appears fastened,Strap appears fastened,21.85,synthetic_prototype_benchmark
+SC-0757,rider_127,overcast,full_face,Strap appears unfastened,Strap appears unfastened,19.34,synthetic_prototype_benchmark
+SC-0758,rider_127,indoor,full_face,Strap appears unfastened,Strap appears unfastened,20.61,synthetic_prototype_benchmark
+SC-0759,rider_127,daylight,open_face,Strap appears unfastened,Verification uncertain,35.5,synthetic_prototype_benchmark
+SC-0760,rider_127,overcast,open_face,Strap not visible,Verification uncertain,24.53,synthetic_prototype_benchmark
+SC-0761,rider_127,daylight,open_face,Strap appears unfastened,Strap appears unfastened,25.52,synthetic_prototype_benchmark
+SC-0762,rider_127,low_light,full_face,Verification uncertain,Verification uncertain,20.81,synthetic_prototype_benchmark
+SC-0763,rider_128,low_light,full_face,Verification uncertain,Verification uncertain,21.4,synthetic_prototype_benchmark
+SC-0764,rider_128,daylight,full_face,Strap appears fastened,Strap appears fastened,22.09,synthetic_prototype_benchmark
+SC-0765,rider_128,daylight,full_face,Strap appears unfastened,Strap appears unfastened,21.96,synthetic_prototype_benchmark
+SC-0766,rider_128,daylight,full_face,Strap appears fastened,Strap appears fastened,18.73,synthetic_prototype_benchmark
+SC-0767,rider_128,daylight,open_face,Strap not visible,Strap not visible,18.96,synthetic_prototype_benchmark
+SC-0768,rider_128,daylight,full_face,Strap appears fastened,Strap appears fastened,20.81,synthetic_prototype_benchmark
+SC-0769,rider_129,low_light,open_face,Verification uncertain,Verification uncertain,16.52,synthetic_prototype_benchmark
+SC-0770,rider_129,daylight,full_face,Strap appears unfastened,Strap appears unfastened,20.22,synthetic_prototype_benchmark
+SC-0771,rider_129,low_light,full_face,Strap appears unfastened,Strap appears unfastened,23.12,synthetic_prototype_benchmark
+SC-0772,rider_129,daylight,open_face,Strap appears fastened,Strap appears fastened,26.19,synthetic_prototype_benchmark
+SC-0773,rider_129,low_light,open_face,Strap appears unfastened,Strap appears unfastened,27.94,synthetic_prototype_benchmark
+SC-0774,rider_129,daylight,full_face,Strap appears unfastened,Strap appears unfastened,25.99,synthetic_prototype_benchmark
+SC-0775,rider_130,overcast,open_face,Strap appears fastened,Strap appears unfastened,35.51,synthetic_prototype_benchmark
+SC-0776,rider_130,overcast,full_face,Strap appears unfastened,Strap appears unfastened,22.37,synthetic_prototype_benchmark
+SC-0777,rider_130,daylight,full_face,Verification uncertain,Verification uncertain,19.56,synthetic_prototype_benchmark
+SC-0778,rider_130,daylight,full_face,Strap not visible,Strap not visible,22.86,synthetic_prototype_benchmark
+SC-0779,rider_130,overcast,full_face,Strap appears unfastened,Strap appears unfastened,27.63,synthetic_prototype_benchmark
+SC-0780,rider_130,daylight,full_face,Strap appears unfastened,Strap appears unfastened,30.26,synthetic_prototype_benchmark
+SC-0781,rider_131,daylight,open_face,Strap appears unfastened,Strap appears unfastened,29.57,synthetic_prototype_benchmark
+SC-0782,rider_131,daylight,half_shell,Strap appears fastened,Strap appears fastened,31.67,synthetic_prototype_benchmark
+SC-0783,rider_131,indoor,half_shell,Strap appears fastened,Strap appears fastened,19.81,synthetic_prototype_benchmark
+SC-0784,rider_131,daylight,open_face,Strap appears unfastened,Strap appears unfastened,23.97,synthetic_prototype_benchmark
+SC-0785,rider_131,daylight,full_face,Strap appears unfastened,Strap appears unfastened,26.51,synthetic_prototype_benchmark
+SC-0786,rider_131,indoor,full_face,Strap appears fastened,Strap appears fastened,22.47,synthetic_prototype_benchmark
+SC-0787,rider_132,low_light,full_face,Strap not visible,Verification uncertain,25.35,synthetic_prototype_benchmark
+SC-0788,rider_132,daylight,full_face,Strap appears fastened,Strap appears fastened,25.09,synthetic_prototype_benchmark
+SC-0789,rider_132,daylight,full_face,Strap appears fastened,Strap appears fastened,24.37,synthetic_prototype_benchmark
+SC-0790,rider_132,overcast,full_face,Strap appears fastened,Strap appears fastened,32.57,synthetic_prototype_benchmark
+SC-0791,rider_132,daylight,open_face,Strap appears unfastened,Verification uncertain,26.51,synthetic_prototype_benchmark
+SC-0792,rider_132,daylight,full_face,Strap not visible,Strap not visible,22.79,synthetic_prototype_benchmark
+SC-0793,rider_133,daylight,full_face,Verification uncertain,Verification uncertain,19.67,synthetic_prototype_benchmark
+SC-0794,rider_133,overcast,open_face,Strap not visible,Strap not visible,15.61,synthetic_prototype_benchmark
+SC-0795,rider_133,low_light,open_face,Strap appears unfastened,Strap appears unfastened,21.47,synthetic_prototype_benchmark
+SC-0796,rider_133,daylight,open_face,Verification uncertain,Strap not visible,30.95,synthetic_prototype_benchmark
+SC-0797,rider_133,overcast,half_shell,Strap appears fastened,Strap appears fastened,19.35,synthetic_prototype_benchmark
+SC-0798,rider_133,low_light,open_face,Strap appears fastened,Strap appears fastened,23.65,synthetic_prototype_benchmark
+SC-0799,rider_134,overcast,half_shell,Strap not visible,Strap not visible,29.67,synthetic_prototype_benchmark
+SC-0800,rider_134,daylight,full_face,Strap not visible,Strap not visible,30.68,synthetic_prototype_benchmark
+SC-0801,rider_134,indoor,open_face,Strap not visible,Verification uncertain,23.65,synthetic_prototype_benchmark
+SC-0802,rider_134,indoor,half_shell,Strap appears unfastened,Strap appears unfastened,25.15,synthetic_prototype_benchmark
+SC-0803,rider_134,indoor,full_face,Strap not visible,Strap not visible,20.33,synthetic_prototype_benchmark
+SC-0804,rider_134,daylight,full_face,Verification uncertain,Verification uncertain,19.75,synthetic_prototype_benchmark
+SC-0805,rider_135,daylight,half_shell,Strap appears fastened,Strap appears fastened,29.1,synthetic_prototype_benchmark
+SC-0806,rider_135,daylight,full_face,Strap appears fastened,Strap appears fastened,27.02,synthetic_prototype_benchmark
+SC-0807,rider_135,daylight,full_face,Strap appears unfastened,Strap appears unfastened,28.61,synthetic_prototype_benchmark
+SC-0808,rider_135,indoor,full_face,Strap appears fastened,Strap appears fastened,25.17,synthetic_prototype_benchmark
+SC-0809,rider_135,low_light,full_face,Strap not visible,Strap not visible,20.19,synthetic_prototype_benchmark
+SC-0810,rider_135,daylight,full_face,Strap appears unfastened,Strap appears unfastened,20.71,synthetic_prototype_benchmark
+SC-0811,rider_136,low_light,full_face,Strap appears fastened,Strap appears fastened,32.15,synthetic_prototype_benchmark
+SC-0812,rider_136,daylight,full_face,Strap appears unfastened,Strap appears unfastened,24.24,synthetic_prototype_benchmark
+SC-0813,rider_136,low_light,full_face,Strap appears unfastened,Strap appears unfastened,18.0,synthetic_prototype_benchmark
+SC-0814,rider_136,overcast,half_shell,Strap not visible,Strap not visible,15.89,synthetic_prototype_benchmark
+SC-0815,rider_136,indoor,full_face,Strap appears unfastened,Strap appears unfastened,25.18,synthetic_prototype_benchmark
+SC-0816,rider_136,daylight,full_face,Strap appears fastened,Strap appears fastened,29.41,synthetic_prototype_benchmark
+SC-0817,rider_137,daylight,open_face,Strap appears fastened,Strap appears fastened,22.91,synthetic_prototype_benchmark
+SC-0818,rider_137,daylight,full_face,Strap not visible,Strap not visible,22.72,synthetic_prototype_benchmark
+SC-0819,rider_137,overcast,full_face,Strap appears unfastened,Strap appears unfastened,31.82,synthetic_prototype_benchmark
+SC-0820,rider_137,low_light,full_face,Strap appears unfastened,Strap appears unfastened,21.02,synthetic_prototype_benchmark
+SC-0821,rider_137,overcast,full_face,Strap not visible,Verification uncertain,24.12,synthetic_prototype_benchmark
+SC-0822,rider_137,indoor,open_face,Strap appears fastened,Strap appears fastened,23.71,synthetic_prototype_benchmark
+SC-0823,rider_138,daylight,open_face,Verification uncertain,Verification uncertain,30.81,synthetic_prototype_benchmark
+SC-0824,rider_138,daylight,open_face,Strap appears fastened,Strap appears fastened,22.78,synthetic_prototype_benchmark
+SC-0825,rider_138,overcast,half_shell,Strap appears unfastened,Strap appears unfastened,21.1,synthetic_prototype_benchmark
+SC-0826,rider_138,daylight,full_face,Strap appears fastened,Strap appears fastened,21.03,synthetic_prototype_benchmark
+SC-0827,rider_138,daylight,full_face,Strap appears fastened,Strap appears fastened,16.51,synthetic_prototype_benchmark
+SC-0828,rider_138,indoor,open_face,Strap appears fastened,Strap appears fastened,30.37,synthetic_prototype_benchmark
+SC-0829,rider_139,overcast,open_face,Verification uncertain,Strap not visible,32.95,synthetic_prototype_benchmark
+SC-0830,rider_139,daylight,open_face,Verification uncertain,Verification uncertain,19.62,synthetic_prototype_benchmark
+SC-0831,rider_139,low_light,full_face,Strap appears fastened,Verification uncertain,27.29,synthetic_prototype_benchmark
+SC-0832,rider_139,daylight,open_face,Strap not visible,Strap not visible,27.12,synthetic_prototype_benchmark
+SC-0833,rider_139,indoor,full_face,Strap appears fastened,Verification uncertain,25.44,synthetic_prototype_benchmark
+SC-0834,rider_139,low_light,half_shell,Strap appears fastened,Verification uncertain,28.3,synthetic_prototype_benchmark
+SC-0835,rider_140,overcast,full_face,Strap appears fastened,Strap appears fastened,19.22,synthetic_prototype_benchmark
+SC-0836,rider_140,overcast,half_shell,Strap appears unfastened,Strap appears unfastened,25.13,synthetic_prototype_benchmark
+SC-0837,rider_140,daylight,open_face,Strap appears fastened,Strap appears fastened,26.75,synthetic_prototype_benchmark
+SC-0838,rider_140,overcast,full_face,Strap appears fastened,Strap appears fastened,23.82,synthetic_prototype_benchmark
+SC-0839,rider_140,indoor,open_face,Strap appears fastened,Verification uncertain,23.65,synthetic_prototype_benchmark
+SC-0840,rider_140,indoor,full_face,Strap not visible,Strap not visible,25.34,synthetic_prototype_benchmark
+SC-0841,rider_141,daylight,open_face,Strap appears unfastened,Strap appears fastened,28.63,synthetic_prototype_benchmark
+SC-0842,rider_141,daylight,full_face,Strap appears unfastened,Strap appears unfastened,25.93,synthetic_prototype_benchmark
+SC-0843,rider_141,daylight,open_face,Strap appears unfastened,Strap appears unfastened,34.47,synthetic_prototype_benchmark
+SC-0844,rider_141,overcast,full_face,Strap appears fastened,Strap appears fastened,28.88,synthetic_prototype_benchmark
+SC-0845,rider_141,overcast,open_face,Strap appears fastened,Strap appears fastened,27.03,synthetic_prototype_benchmark
+SC-0846,rider_141,low_light,full_face,Strap appears fastened,Strap appears fastened,30.01,synthetic_prototype_benchmark
+SC-0847,rider_142,low_light,full_face,Strap appears fastened,Strap appears fastened,26.3,synthetic_prototype_benchmark
+SC-0848,rider_142,indoor,full_face,Strap appears fastened,Strap appears fastened,22.18,synthetic_prototype_benchmark
+SC-0849,rider_142,daylight,full_face,Strap appears unfastened,Strap appears unfastened,29.91,synthetic_prototype_benchmark
+SC-0850,rider_142,overcast,full_face,Strap appears fastened,Strap appears fastened,28.69,synthetic_prototype_benchmark
+SC-0851,rider_142,daylight,half_shell,Strap appears unfastened,Verification uncertain,29.59,synthetic_prototype_benchmark
+SC-0852,rider_142,daylight,full_face,Strap not visible,Strap not visible,23.42,synthetic_prototype_benchmark
+SC-0853,rider_143,overcast,half_shell,Strap not visible,Strap not visible,25.43,synthetic_prototype_benchmark
+SC-0854,rider_143,indoor,open_face,Strap not visible,Strap not visible,24.88,synthetic_prototype_benchmark
+SC-0855,rider_143,overcast,full_face,Strap appears fastened,Strap appears fastened,21.54,synthetic_prototype_benchmark
+SC-0856,rider_143,overcast,open_face,Strap appears unfastened,Strap appears unfastened,25.49,synthetic_prototype_benchmark
+SC-0857,rider_143,low_light,open_face,Strap appears fastened,Strap appears fastened,23.58,synthetic_prototype_benchmark
+SC-0858,rider_143,daylight,full_face,Strap not visible,Strap not visible,16.5,synthetic_prototype_benchmark
+SC-0859,rider_144,low_light,open_face,Strap appears fastened,Strap appears fastened,24.9,synthetic_prototype_benchmark
+SC-0860,rider_144,indoor,half_shell,Verification uncertain,Verification uncertain,25.72,synthetic_prototype_benchmark
+SC-0861,rider_144,daylight,full_face,Verification uncertain,Verification uncertain,21.84,synthetic_prototype_benchmark
+SC-0862,rider_144,overcast,open_face,Strap appears unfastened,Strap appears fastened,21.92,synthetic_prototype_benchmark
+SC-0863,rider_144,low_light,open_face,Verification uncertain,Verification uncertain,20.36,synthetic_prototype_benchmark
+SC-0864,rider_144,overcast,half_shell,Strap appears fastened,Strap appears fastened,19.48,synthetic_prototype_benchmark
+SC-0865,rider_145,indoor,full_face,Verification uncertain,Verification uncertain,23.71,synthetic_prototype_benchmark
+SC-0866,rider_145,indoor,full_face,Verification uncertain,Strap not visible,24.51,synthetic_prototype_benchmark
+SC-0867,rider_145,indoor,full_face,Strap appears fastened,Strap appears fastened,26.2,synthetic_prototype_benchmark
+SC-0868,rider_145,daylight,full_face,Strap appears unfastened,Strap appears unfastened,21.05,synthetic_prototype_benchmark
+SC-0869,rider_145,daylight,open_face,Strap appears fastened,Strap appears fastened,28.42,synthetic_prototype_benchmark
+SC-0870,rider_145,overcast,full_face,Strap not visible,Strap not visible,16.44,synthetic_prototype_benchmark
+SC-0871,rider_146,overcast,open_face,Strap appears unfastened,Strap appears unfastened,25.89,synthetic_prototype_benchmark
+SC-0872,rider_146,indoor,half_shell,Strap appears fastened,Strap appears fastened,22.7,synthetic_prototype_benchmark
+SC-0873,rider_146,daylight,full_face,Strap appears unfastened,Strap appears unfastened,26.54,synthetic_prototype_benchmark
+SC-0874,rider_146,daylight,half_shell,Strap not visible,Verification uncertain,22.43,synthetic_prototype_benchmark
+SC-0875,rider_146,low_light,open_face,Verification uncertain,Strap not visible,22.39,synthetic_prototype_benchmark
+SC-0876,rider_146,overcast,open_face,Strap not visible,Strap not visible,25.55,synthetic_prototype_benchmark
+SC-0877,rider_147,daylight,full_face,Strap appears unfastened,Strap appears unfastened,31.07,synthetic_prototype_benchmark
+SC-0878,rider_147,indoor,full_face,Strap not visible,Strap not visible,28.83,synthetic_prototype_benchmark
+SC-0879,rider_147,overcast,half_shell,Strap appears fastened,Strap appears fastened,23.4,synthetic_prototype_benchmark
+SC-0880,rider_147,daylight,full_face,Verification uncertain,Verification uncertain,15.69,synthetic_prototype_benchmark
+SC-0881,rider_147,overcast,open_face,Strap appears fastened,Verification uncertain,22.36,synthetic_prototype_benchmark
+SC-0882,rider_147,daylight,full_face,Strap appears fastened,Strap appears fastened,27.14,synthetic_prototype_benchmark
+SC-0883,rider_148,indoor,half_shell,Strap appears fastened,Strap appears fastened,23.67,synthetic_prototype_benchmark
+SC-0884,rider_148,daylight,half_shell,Strap appears fastened,Strap appears fastened,27.62,synthetic_prototype_benchmark
+SC-0885,rider_148,overcast,full_face,Verification uncertain,Verification uncertain,26.59,synthetic_prototype_benchmark
+SC-0886,rider_148,daylight,open_face,Strap appears unfastened,Strap appears unfastened,24.92,synthetic_prototype_benchmark
+SC-0887,rider_148,indoor,half_shell,Strap not visible,Strap not visible,21.52,synthetic_prototype_benchmark
+SC-0888,rider_148,daylight,half_shell,Strap appears fastened,Strap appears fastened,25.31,synthetic_prototype_benchmark
+SC-0889,rider_149,indoor,open_face,Strap appears fastened,Strap appears fastened,32.55,synthetic_prototype_benchmark
+SC-0890,rider_149,low_light,full_face,Verification uncertain,Verification uncertain,24.45,synthetic_prototype_benchmark
+SC-0891,rider_149,overcast,full_face,Strap appears unfastened,Strap appears unfastened,23.72,synthetic_prototype_benchmark
+SC-0892,rider_149,daylight,open_face,Strap appears unfastened,Strap appears unfastened,14.88,synthetic_prototype_benchmark
+SC-0893,rider_149,overcast,full_face,Verification uncertain,Verification uncertain,20.26,synthetic_prototype_benchmark
+SC-0894,rider_149,daylight,half_shell,Strap not visible,Strap not visible,24.91,synthetic_prototype_benchmark
+SC-0895,rider_150,indoor,half_shell,Strap appears fastened,Strap appears fastened,27.03,synthetic_prototype_benchmark
+SC-0896,rider_150,low_light,open_face,Strap appears unfastened,Strap appears unfastened,22.43,synthetic_prototype_benchmark
+SC-0897,rider_150,daylight,open_face,Strap appears fastened,Strap appears fastened,28.82,synthetic_prototype_benchmark
+SC-0898,rider_150,overcast,half_shell,Strap appears fastened,Strap appears fastened,30.07,synthetic_prototype_benchmark
+SC-0899,rider_150,low_light,open_face,Strap appears fastened,Strap appears fastened,26.34,synthetic_prototype_benchmark
+SC-0900,rider_150,low_light,open_face,Strap appears fastened,Strap appears fastened,23.54,synthetic_prototype_benchmark
+SC-0901,rider_151,indoor,full_face,Strap not visible,Strap not visible,20.88,synthetic_prototype_benchmark
+SC-0902,rider_151,overcast,full_face,Strap appears fastened,Strap appears fastened,28.09,synthetic_prototype_benchmark
+SC-0903,rider_151,indoor,open_face,Strap appears unfastened,Strap appears unfastened,28.22,synthetic_prototype_benchmark
+SC-0904,rider_151,daylight,full_face,Strap appears fastened,Strap appears fastened,26.48,synthetic_prototype_benchmark
+SC-0905,rider_151,daylight,full_face,Verification uncertain,Strap not visible,22.0,synthetic_prototype_benchmark
+SC-0906,rider_151,daylight,open_face,Strap appears fastened,Strap appears fastened,28.03,synthetic_prototype_benchmark
+SC-0907,rider_152,overcast,full_face,Strap appears unfastened,Strap appears unfastened,26.39,synthetic_prototype_benchmark
+SC-0908,rider_152,indoor,open_face,Strap appears unfastened,Strap appears unfastened,27.19,synthetic_prototype_benchmark
+SC-0909,rider_152,indoor,open_face,Strap appears unfastened,Strap appears unfastened,24.51,synthetic_prototype_benchmark
+SC-0910,rider_152,low_light,full_face,Strap not visible,Verification uncertain,23.37,synthetic_prototype_benchmark
+SC-0911,rider_152,overcast,full_face,Strap appears unfastened,Strap appears unfastened,26.08,synthetic_prototype_benchmark
+SC-0912,rider_152,daylight,open_face,Strap appears fastened,Strap appears fastened,21.86,synthetic_prototype_benchmark
+SC-0913,rider_153,daylight,full_face,Strap appears fastened,Strap appears fastened,26.16,synthetic_prototype_benchmark
+SC-0914,rider_153,indoor,full_face,Strap appears unfastened,Strap appears unfastened,22.76,synthetic_prototype_benchmark
+SC-0915,rider_153,daylight,open_face,Strap appears unfastened,Strap appears unfastened,22.73,synthetic_prototype_benchmark
+SC-0916,rider_153,daylight,full_face,Strap appears fastened,Strap appears fastened,26.56,synthetic_prototype_benchmark
+SC-0917,rider_153,indoor,open_face,Strap appears fastened,Strap appears fastened,21.29,synthetic_prototype_benchmark
+SC-0918,rider_153,overcast,full_face,Strap not visible,Verification uncertain,27.31,synthetic_prototype_benchmark
+SC-0919,rider_154,indoor,open_face,Strap appears fastened,Strap appears fastened,20.82,synthetic_prototype_benchmark
+SC-0920,rider_154,indoor,full_face,Strap appears fastened,Strap appears fastened,14.1,synthetic_prototype_benchmark
+SC-0921,rider_154,daylight,full_face,Strap appears fastened,Strap appears unfastened,22.5,synthetic_prototype_benchmark
+SC-0922,rider_154,daylight,open_face,Strap not visible,Strap not visible,27.46,synthetic_prototype_benchmark
+SC-0923,rider_154,overcast,open_face,Strap appears fastened,Strap appears fastened,19.44,synthetic_prototype_benchmark
+SC-0924,rider_154,daylight,open_face,Strap appears unfastened,Strap appears unfastened,26.18,synthetic_prototype_benchmark
+SC-0925,rider_155,daylight,full_face,Strap appears fastened,Strap appears fastened,24.67,synthetic_prototype_benchmark
+SC-0926,rider_155,daylight,full_face,Strap appears fastened,Strap appears fastened,21.9,synthetic_prototype_benchmark
+SC-0927,rider_155,overcast,full_face,Strap not visible,Strap not visible,30.67,synthetic_prototype_benchmark
+SC-0928,rider_155,daylight,full_face,Strap appears fastened,Strap appears fastened,27.39,synthetic_prototype_benchmark
+SC-0929,rider_155,overcast,open_face,Strap appears fastened,Strap appears fastened,21.93,synthetic_prototype_benchmark
+SC-0930,rider_155,overcast,full_face,Strap appears fastened,Strap appears fastened,27.07,synthetic_prototype_benchmark
+SC-0931,rider_156,overcast,half_shell,Strap appears fastened,Verification uncertain,24.58,synthetic_prototype_benchmark
+SC-0932,rider_156,overcast,open_face,Strap appears fastened,Strap appears fastened,27.36,synthetic_prototype_benchmark
+SC-0933,rider_156,low_light,full_face,Strap appears unfastened,Strap appears unfastened,16.57,synthetic_prototype_benchmark
+SC-0934,rider_156,low_light,full_face,Verification uncertain,Verification uncertain,21.72,synthetic_prototype_benchmark
+SC-0935,rider_156,overcast,full_face,Strap appears fastened,Strap appears fastened,28.5,synthetic_prototype_benchmark
+SC-0936,rider_156,indoor,full_face,Strap appears fastened,Strap appears fastened,22.01,synthetic_prototype_benchmark
+SC-0937,rider_157,daylight,half_shell,Strap appears fastened,Strap appears fastened,21.39,synthetic_prototype_benchmark
+SC-0938,rider_157,indoor,full_face,Strap appears unfastened,Strap appears unfastened,20.52,synthetic_prototype_benchmark
+SC-0939,rider_157,indoor,open_face,Strap appears unfastened,Strap appears unfastened,27.74,synthetic_prototype_benchmark
+SC-0940,rider_157,daylight,half_shell,Strap appears fastened,Strap appears fastened,25.39,synthetic_prototype_benchmark
+SC-0941,rider_157,indoor,open_face,Strap appears fastened,Strap appears fastened,21.39,synthetic_prototype_benchmark
+SC-0942,rider_157,daylight,open_face,Strap appears fastened,Strap appears fastened,26.78,synthetic_prototype_benchmark
+SC-0943,rider_158,daylight,full_face,Strap not visible,Verification uncertain,22.11,synthetic_prototype_benchmark
+SC-0944,rider_158,overcast,half_shell,Strap not visible,Strap not visible,20.39,synthetic_prototype_benchmark
+SC-0945,rider_158,indoor,full_face,Strap appears unfastened,Strap appears unfastened,27.85,synthetic_prototype_benchmark
+SC-0946,rider_158,daylight,full_face,Verification uncertain,Strap not visible,29.55,synthetic_prototype_benchmark
+SC-0947,rider_158,daylight,open_face,Strap not visible,Verification uncertain,23.28,synthetic_prototype_benchmark
+SC-0948,rider_158,daylight,half_shell,Strap not visible,Strap not visible,24.67,synthetic_prototype_benchmark
+SC-0949,rider_159,indoor,full_face,Verification uncertain,Verification uncertain,22.61,synthetic_prototype_benchmark
+SC-0950,rider_159,daylight,open_face,Strap appears unfastened,Strap appears unfastened,13.73,synthetic_prototype_benchmark
+SC-0951,rider_159,overcast,full_face,Strap appears fastened,Strap appears fastened,32.5,synthetic_prototype_benchmark
+SC-0952,rider_159,overcast,full_face,Verification uncertain,Verification uncertain,29.58,synthetic_prototype_benchmark
+SC-0953,rider_159,daylight,full_face,Strap appears fastened,Strap appears fastened,22.76,synthetic_prototype_benchmark
+SC-0954,rider_159,daylight,half_shell,Verification uncertain,Verification uncertain,21.23,synthetic_prototype_benchmark
+SC-0955,rider_160,indoor,full_face,Strap appears fastened,Strap appears fastened,23.32,synthetic_prototype_benchmark
+SC-0956,rider_160,low_light,full_face,Strap appears fastened,Verification uncertain,18.53,synthetic_prototype_benchmark
+SC-0957,rider_160,overcast,full_face,Strap appears fastened,Strap appears fastened,20.0,synthetic_prototype_benchmark
+SC-0958,rider_160,indoor,half_shell,Strap appears unfastened,Strap appears unfastened,27.61,synthetic_prototype_benchmark
+SC-0959,rider_160,overcast,open_face,Strap not visible,Strap not visible,21.0,synthetic_prototype_benchmark
+SC-0960,rider_160,indoor,open_face,Strap not visible,Strap not visible,28.83,synthetic_prototype_benchmark
+SC-0961,rider_161,indoor,half_shell,Strap appears unfastened,Strap appears unfastened,23.52,synthetic_prototype_benchmark
+SC-0962,rider_161,daylight,half_shell,Strap appears unfastened,Strap appears unfastened,26.86,synthetic_prototype_benchmark
+SC-0963,rider_161,daylight,open_face,Strap appears fastened,Verification uncertain,24.72,synthetic_prototype_benchmark
+SC-0964,rider_161,daylight,full_face,Strap not visible,Strap not visible,29.88,synthetic_prototype_benchmark
+SC-0965,rider_161,daylight,full_face,Strap appears fastened,Strap appears fastened,20.45,synthetic_prototype_benchmark
+SC-0966,rider_161,daylight,full_face,Strap appears fastened,Strap appears fastened,24.6,synthetic_prototype_benchmark
+SC-0967,rider_162,indoor,open_face,Verification uncertain,Strap not visible,23.48,synthetic_prototype_benchmark
+SC-0968,rider_162,low_light,half_shell,Strap appears unfastened,Strap appears unfastened,28.42,synthetic_prototype_benchmark
+SC-0969,rider_162,low_light,full_face,Strap appears fastened,Strap appears fastened,14.92,synthetic_prototype_benchmark
+SC-0970,rider_162,low_light,open_face,Verification uncertain,Verification uncertain,25.7,synthetic_prototype_benchmark
+SC-0971,rider_162,overcast,full_face,Strap appears unfastened,Strap appears unfastened,20.97,synthetic_prototype_benchmark
+SC-0972,rider_162,daylight,open_face,Strap appears fastened,Strap appears fastened,27.13,synthetic_prototype_benchmark
+SC-0973,rider_163,indoor,open_face,Strap not visible,Verification uncertain,25.1,synthetic_prototype_benchmark
+SC-0974,rider_163,overcast,half_shell,Strap appears fastened,Strap appears fastened,26.42,synthetic_prototype_benchmark
+SC-0975,rider_163,daylight,full_face,Strap appears unfastened,Strap appears unfastened,25.75,synthetic_prototype_benchmark
+SC-0976,rider_163,overcast,full_face,Strap appears unfastened,Strap appears unfastened,29.14,synthetic_prototype_benchmark
+SC-0977,rider_163,overcast,half_shell,Verification uncertain,Strap not visible,18.86,synthetic_prototype_benchmark
+SC-0978,rider_163,indoor,full_face,Strap appears fastened,Strap appears fastened,23.64,synthetic_prototype_benchmark
+SC-0979,rider_164,overcast,full_face,Strap appears fastened,Strap appears fastened,19.46,synthetic_prototype_benchmark
+SC-0980,rider_164,daylight,full_face,Verification uncertain,Verification uncertain,22.0,synthetic_prototype_benchmark
+SC-0981,rider_164,daylight,full_face,Strap appears fastened,Strap appears fastened,22.72,synthetic_prototype_benchmark
+SC-0982,rider_164,daylight,full_face,Strap appears fastened,Strap appears fastened,22.5,synthetic_prototype_benchmark
+SC-0983,rider_164,daylight,open_face,Strap not visible,Strap not visible,28.15,synthetic_prototype_benchmark
+SC-0984,rider_164,daylight,full_face,Strap appears unfastened,Strap appears unfastened,24.15,synthetic_prototype_benchmark
+SC-0985,rider_165,daylight,open_face,Strap not visible,Strap not visible,18.5,synthetic_prototype_benchmark
+SC-0986,rider_165,daylight,open_face,Strap not visible,Verification uncertain,20.93,synthetic_prototype_benchmark
+SC-0987,rider_165,indoor,open_face,Strap appears unfastened,Strap appears unfastened,23.91,synthetic_prototype_benchmark
+SC-0988,rider_165,daylight,full_face,Verification uncertain,Verification uncertain,17.63,synthetic_prototype_benchmark
+SC-0989,rider_165,daylight,full_face,Verification uncertain,Verification uncertain,29.96,synthetic_prototype_benchmark
+SC-0990,rider_165,daylight,full_face,Strap appears fastened,Strap appears fastened,24.15,synthetic_prototype_benchmark
+SC-0991,rider_166,overcast,half_shell,Verification uncertain,Verification uncertain,31.18,synthetic_prototype_benchmark
+SC-0992,rider_166,daylight,full_face,Strap appears fastened,Strap appears fastened,20.59,synthetic_prototype_benchmark
+SC-0993,rider_166,daylight,half_shell,Verification uncertain,Strap not visible,25.79,synthetic_prototype_benchmark
+SC-0994,rider_166,indoor,full_face,Strap appears unfastened,Strap appears unfastened,25.32,synthetic_prototype_benchmark
+SC-0995,rider_166,overcast,full_face,Strap appears fastened,Strap appears fastened,26.57,synthetic_prototype_benchmark
+SC-0996,rider_166,indoor,open_face,Strap appears fastened,Strap appears fastened,30.47,synthetic_prototype_benchmark
+SC-0997,rider_167,overcast,full_face,Strap appears fastened,Strap appears fastened,18.2,synthetic_prototype_benchmark
+SC-0998,rider_167,daylight,open_face,Strap appears fastened,Verification uncertain,28.76,synthetic_prototype_benchmark
+SC-0999,rider_167,overcast,full_face,Verification uncertain,Verification uncertain,27.04,synthetic_prototype_benchmark
+SC-1000,rider_167,daylight,half_shell,Strap appears fastened,Strap appears fastened,27.15,synthetic_prototype_benchmark
+SC-1001,rider_167,low_light,full_face,Verification uncertain,Strap not visible,21.92,synthetic_prototype_benchmark
+SC-1002,rider_167,indoor,open_face,Strap appears fastened,Strap appears fastened,23.62,synthetic_prototype_benchmark
+SC-1003,rider_168,low_light,full_face,Strap appears fastened,Verification uncertain,21.63,synthetic_prototype_benchmark
+SC-1004,rider_168,daylight,full_face,Strap appears unfastened,Strap appears unfastened,17.25,synthetic_prototype_benchmark
+SC-1005,rider_168,overcast,full_face,Strap appears fastened,Verification uncertain,27.33,synthetic_prototype_benchmark
+SC-1006,rider_168,indoor,full_face,Strap appears unfastened,Strap appears unfastened,29.76,synthetic_prototype_benchmark
+SC-1007,rider_168,low_light,full_face,Strap appears fastened,Strap appears fastened,28.7,synthetic_prototype_benchmark
+SC-1008,rider_168,low_light,open_face,Verification uncertain,Verification uncertain,28.02,synthetic_prototype_benchmark
+SC-1009,rider_169,daylight,open_face,Strap not visible,Strap not visible,25.02,synthetic_prototype_benchmark
+SC-1010,rider_169,overcast,open_face,Strap appears fastened,Verification uncertain,20.7,synthetic_prototype_benchmark
+SC-1011,rider_169,low_light,full_face,Strap appears fastened,Strap appears fastened,23.31,synthetic_prototype_benchmark
+SC-1012,rider_169,overcast,full_face,Strap not visible,Strap not visible,30.36,synthetic_prototype_benchmark
+SC-1013,rider_169,low_light,full_face,Strap appears unfastened,Strap appears unfastened,27.67,synthetic_prototype_benchmark
+SC-1014,rider_169,overcast,full_face,Strap appears unfastened,Strap appears unfastened,26.29,synthetic_prototype_benchmark
+SC-1015,rider_170,daylight,half_shell,Verification uncertain,Verification uncertain,29.93,synthetic_prototype_benchmark
+SC-1016,rider_170,indoor,open_face,Strap appears unfastened,Strap appears unfastened,23.26,synthetic_prototype_benchmark
+SC-1017,rider_170,daylight,half_shell,Strap appears unfastened,Strap appears unfastened,21.15,synthetic_prototype_benchmark
+SC-1018,rider_170,low_light,half_shell,Strap appears fastened,Strap appears unfastened,23.25,synthetic_prototype_benchmark
+SC-1019,rider_170,low_light,full_face,Strap appears fastened,Verification uncertain,22.39,synthetic_prototype_benchmark
+SC-1020,rider_170,overcast,full_face,Strap appears unfastened,Strap appears unfastened,22.21,synthetic_prototype_benchmark
+SC-1021,rider_171,indoor,half_shell,Strap appears unfastened,Verification uncertain,20.41,synthetic_prototype_benchmark
+SC-1022,rider_171,overcast,open_face,Strap appears fastened,Strap appears fastened,23.7,synthetic_prototype_benchmark
+SC-1023,rider_171,overcast,full_face,Verification uncertain,Verification uncertain,24.18,synthetic_prototype_benchmark
+SC-1024,rider_171,indoor,half_shell,Strap not visible,Strap not visible,32.26,synthetic_prototype_benchmark
+SC-1025,rider_171,overcast,full_face,Strap appears fastened,Strap appears fastened,18.02,synthetic_prototype_benchmark
+SC-1026,rider_171,indoor,full_face,Strap appears unfastened,Verification uncertain,22.18,synthetic_prototype_benchmark
+SC-1027,rider_172,overcast,full_face,Strap appears fastened,Strap appears fastened,30.14,synthetic_prototype_benchmark
+SC-1028,rider_172,overcast,full_face,Strap appears unfastened,Strap appears unfastened,29.28,synthetic_prototype_benchmark
+SC-1029,rider_172,low_light,full_face,Strap appears unfastened,Strap appears unfastened,29.11,synthetic_prototype_benchmark
+SC-1030,rider_172,low_light,full_face,Verification uncertain,Verification uncertain,23.64,synthetic_prototype_benchmark
+SC-1031,rider_172,indoor,full_face,Strap appears fastened,Strap appears fastened,22.3,synthetic_prototype_benchmark
+SC-1032,rider_172,overcast,full_face,Strap appears fastened,Strap appears fastened,24.28,synthetic_prototype_benchmark
+SC-1033,rider_173,indoor,open_face,Strap not visible,Strap not visible,30.46,synthetic_prototype_benchmark
+SC-1034,rider_173,low_light,open_face,Strap appears unfastened,Verification uncertain,20.54,synthetic_prototype_benchmark
+SC-1035,rider_173,low_light,full_face,Strap appears unfastened,Strap appears unfastened,20.3,synthetic_prototype_benchmark
+SC-1036,rider_173,indoor,half_shell,Strap appears fastened,Strap appears fastened,17.51,synthetic_prototype_benchmark
+SC-1037,rider_173,indoor,full_face,Strap appears unfastened,Strap appears unfastened,27.91,synthetic_prototype_benchmark
+SC-1038,rider_173,overcast,open_face,Strap appears fastened,Strap appears fastened,30.31,synthetic_prototype_benchmark
+SC-1039,rider_174,low_light,open_face,Strap appears unfastened,Strap appears unfastened,23.14,synthetic_prototype_benchmark
+SC-1040,rider_174,daylight,open_face,Verification uncertain,Verification uncertain,28.88,synthetic_prototype_benchmark
+SC-1041,rider_174,indoor,full_face,Strap appears unfastened,Strap appears unfastened,17.37,synthetic_prototype_benchmark
+SC-1042,rider_174,daylight,full_face,Strap appears fastened,Strap appears fastened,23.67,synthetic_prototype_benchmark
+SC-1043,rider_174,low_light,full_face,Strap appears fastened,Verification uncertain,27.53,synthetic_prototype_benchmark
+SC-1044,rider_174,daylight,open_face,Strap not visible,Strap not visible,27.65,synthetic_prototype_benchmark
+SC-1045,rider_175,overcast,open_face,Strap appears unfastened,Strap appears fastened,20.9,synthetic_prototype_benchmark
+SC-1046,rider_175,indoor,open_face,Strap appears fastened,Strap appears fastened,27.21,synthetic_prototype_benchmark
+SC-1047,rider_175,low_light,open_face,Strap appears unfastened,Strap appears unfastened,25.55,synthetic_prototype_benchmark
+SC-1048,rider_175,overcast,half_shell,Verification uncertain,Verification uncertain,19.98,synthetic_prototype_benchmark
+SC-1049,rider_175,daylight,open_face,Strap appears fastened,Strap appears fastened,29.07,synthetic_prototype_benchmark
+SC-1050,rider_175,daylight,open_face,Verification uncertain,Verification uncertain,25.97,synthetic_prototype_benchmark
+SC-1051,rider_176,overcast,full_face,Strap appears fastened,Strap appears fastened,25.75,synthetic_prototype_benchmark
+SC-1052,rider_176,indoor,half_shell,Strap appears unfastened,Strap appears unfastened,28.56,synthetic_prototype_benchmark
+SC-1053,rider_176,low_light,half_shell,Strap appears unfastened,Verification uncertain,25.16,synthetic_prototype_benchmark
+SC-1054,rider_176,low_light,open_face,Strap appears unfastened,Verification uncertain,21.73,synthetic_prototype_benchmark
+SC-1055,rider_176,low_light,full_face,Strap appears fastened,Verification uncertain,18.4,synthetic_prototype_benchmark
+SC-1056,rider_176,daylight,full_face,Strap appears unfastened,Verification uncertain,22.95,synthetic_prototype_benchmark
+SC-1057,rider_177,low_light,full_face,Verification uncertain,Verification uncertain,31.24,synthetic_prototype_benchmark
+SC-1058,rider_177,daylight,half_shell,Strap appears fastened,Strap appears fastened,21.67,synthetic_prototype_benchmark
+SC-1059,rider_177,low_light,full_face,Strap appears fastened,Strap appears fastened,18.21,synthetic_prototype_benchmark
+SC-1060,rider_177,low_light,open_face,Strap appears unfastened,Verification uncertain,22.43,synthetic_prototype_benchmark
+SC-1061,rider_177,low_light,full_face,Strap appears fastened,Verification uncertain,24.62,synthetic_prototype_benchmark
+SC-1062,rider_177,daylight,full_face,Strap appears fastened,Strap appears fastened,25.02,synthetic_prototype_benchmark
+SC-1063,rider_178,overcast,full_face,Strap not visible,Verification uncertain,30.98,synthetic_prototype_benchmark
+SC-1064,rider_178,indoor,half_shell,Strap appears fastened,Verification uncertain,19.8,synthetic_prototype_benchmark
+SC-1065,rider_178,low_light,full_face,Strap appears fastened,Strap appears fastened,29.93,synthetic_prototype_benchmark
+SC-1066,rider_178,low_light,half_shell,Verification uncertain,Verification uncertain,28.14,synthetic_prototype_benchmark
+SC-1067,rider_178,low_light,open_face,Strap appears fastened,Strap appears fastened,28.1,synthetic_prototype_benchmark
+SC-1068,rider_178,low_light,open_face,Strap appears fastened,Verification uncertain,24.07,synthetic_prototype_benchmark
+SC-1069,rider_179,indoor,open_face,Strap appears fastened,Strap appears fastened,23.49,synthetic_prototype_benchmark
+SC-1070,rider_179,indoor,full_face,Strap appears fastened,Strap appears fastened,25.2,synthetic_prototype_benchmark
+SC-1071,rider_179,low_light,full_face,Strap not visible,Strap not visible,26.04,synthetic_prototype_benchmark
+SC-1072,rider_179,daylight,full_face,Strap not visible,Strap not visible,21.07,synthetic_prototype_benchmark
+SC-1073,rider_179,indoor,open_face,Strap appears fastened,Strap appears fastened,29.04,synthetic_prototype_benchmark
+SC-1074,rider_179,overcast,open_face,Strap appears unfastened,Strap appears unfastened,25.35,synthetic_prototype_benchmark
+SC-1075,rider_180,overcast,full_face,Strap appears fastened,Verification uncertain,27.16,synthetic_prototype_benchmark
+SC-1076,rider_180,overcast,full_face,Verification uncertain,Verification uncertain,25.33,synthetic_prototype_benchmark
+SC-1077,rider_180,overcast,full_face,Strap appears fastened,Verification uncertain,26.74,synthetic_prototype_benchmark
+SC-1078,rider_180,overcast,open_face,Verification uncertain,Verification uncertain,25.26,synthetic_prototype_benchmark
+SC-1079,rider_180,overcast,full_face,Strap appears unfastened,Strap appears unfastened,28.66,synthetic_prototype_benchmark
+SC-1080,rider_180,indoor,full_face,Strap appears fastened,Strap appears fastened,25.41,synthetic_prototype_benchmark
+SC-1081,rider_181,overcast,full_face,Strap appears fastened,Strap appears fastened,17.07,synthetic_prototype_benchmark
+SC-1082,rider_181,overcast,half_shell,Strap appears fastened,Strap appears fastened,28.91,synthetic_prototype_benchmark
+SC-1083,rider_181,daylight,open_face,Strap appears fastened,Strap appears fastened,26.58,synthetic_prototype_benchmark
+SC-1084,rider_181,overcast,half_shell,Verification uncertain,Strap not visible,36.0,synthetic_prototype_benchmark
+SC-1085,rider_181,daylight,half_shell,Strap appears unfastened,Verification uncertain,30.54,synthetic_prototype_benchmark
+SC-1086,rider_181,daylight,open_face,Strap not visible,Strap not visible,14.8,synthetic_prototype_benchmark
+SC-1087,rider_182,indoor,half_shell,Strap appears unfastened,Strap appears unfastened,21.15,synthetic_prototype_benchmark
+SC-1088,rider_182,daylight,open_face,Strap appears fastened,Strap appears fastened,29.46,synthetic_prototype_benchmark
+SC-1089,rider_182,daylight,open_face,Strap appears fastened,Strap appears fastened,18.53,synthetic_prototype_benchmark
+SC-1090,rider_182,overcast,full_face,Strap appears unfastened,Strap appears unfastened,22.92,synthetic_prototype_benchmark
+SC-1091,rider_182,overcast,full_face,Strap not visible,Strap not visible,25.9,synthetic_prototype_benchmark
+SC-1092,rider_182,daylight,open_face,Strap appears fastened,Strap appears fastened,20.4,synthetic_prototype_benchmark
+SC-1093,rider_183,indoor,open_face,Strap appears fastened,Strap appears fastened,22.13,synthetic_prototype_benchmark
+SC-1094,rider_183,daylight,full_face,Strap appears unfastened,Strap appears unfastened,25.79,synthetic_prototype_benchmark
+SC-1095,rider_183,overcast,full_face,Strap appears fastened,Strap appears fastened,23.82,synthetic_prototype_benchmark
+SC-1096,rider_183,low_light,full_face,Strap appears unfastened,Verification uncertain,19.8,synthetic_prototype_benchmark
+SC-1097,rider_183,indoor,open_face,Strap appears fastened,Strap appears fastened,23.03,synthetic_prototype_benchmark
+SC-1098,rider_183,indoor,full_face,Strap appears unfastened,Verification uncertain,28.03,synthetic_prototype_benchmark
+SC-1099,rider_184,overcast,full_face,Strap appears fastened,Strap appears fastened,23.96,synthetic_prototype_benchmark
+SC-1100,rider_184,overcast,half_shell,Strap appears fastened,Strap appears fastened,25.44,synthetic_prototype_benchmark
+SC-1101,rider_184,daylight,full_face,Verification uncertain,Strap not visible,26.35,synthetic_prototype_benchmark
+SC-1102,rider_184,daylight,full_face,Strap appears fastened,Strap appears fastened,30.59,synthetic_prototype_benchmark
+SC-1103,rider_184,low_light,half_shell,Strap appears unfastened,Verification uncertain,29.59,synthetic_prototype_benchmark
+SC-1104,rider_184,daylight,full_face,Strap appears fastened,Strap appears fastened,30.88,synthetic_prototype_benchmark
+SC-1105,rider_185,overcast,full_face,Verification uncertain,Verification uncertain,31.21,synthetic_prototype_benchmark
+SC-1106,rider_185,overcast,half_shell,Strap appears fastened,Strap appears fastened,28.77,synthetic_prototype_benchmark
+SC-1107,rider_185,daylight,full_face,Verification uncertain,Verification uncertain,23.05,synthetic_prototype_benchmark
+SC-1108,rider_185,daylight,half_shell,Strap appears fastened,Verification uncertain,19.2,synthetic_prototype_benchmark
+SC-1109,rider_185,daylight,half_shell,Strap appears unfastened,Strap appears unfastened,24.12,synthetic_prototype_benchmark
+SC-1110,rider_185,overcast,full_face,Strap not visible,Strap not visible,22.1,synthetic_prototype_benchmark
+SC-1111,rider_186,overcast,half_shell,Verification uncertain,Verification uncertain,26.28,synthetic_prototype_benchmark
+SC-1112,rider_186,daylight,open_face,Strap appears fastened,Strap appears fastened,21.62,synthetic_prototype_benchmark
+SC-1113,rider_186,overcast,half_shell,Strap appears unfastened,Strap appears unfastened,26.82,synthetic_prototype_benchmark
+SC-1114,rider_186,overcast,full_face,Strap appears fastened,Strap appears fastened,32.52,synthetic_prototype_benchmark
+SC-1115,rider_186,daylight,open_face,Strap appears unfastened,Strap appears unfastened,25.82,synthetic_prototype_benchmark
+SC-1116,rider_186,daylight,full_face,Verification uncertain,Verification uncertain,32.63,synthetic_prototype_benchmark
+SC-1117,rider_187,indoor,open_face,Strap appears fastened,Strap appears fastened,19.76,synthetic_prototype_benchmark
+SC-1118,rider_187,daylight,open_face,Strap not visible,Strap not visible,28.86,synthetic_prototype_benchmark
+SC-1119,rider_187,overcast,full_face,Strap appears fastened,Strap appears fastened,26.1,synthetic_prototype_benchmark
+SC-1120,rider_187,indoor,half_shell,Strap appears unfastened,Strap appears unfastened,23.35,synthetic_prototype_benchmark
+SC-1121,rider_187,low_light,open_face,Strap appears unfastened,Verification uncertain,25.01,synthetic_prototype_benchmark
+SC-1122,rider_187,low_light,half_shell,Strap appears fastened,Strap appears fastened,26.09,synthetic_prototype_benchmark
+SC-1123,rider_188,daylight,full_face,Strap appears unfastened,Strap appears unfastened,22.04,synthetic_prototype_benchmark
+SC-1124,rider_188,daylight,full_face,Strap appears fastened,Strap appears fastened,23.85,synthetic_prototype_benchmark
+SC-1125,rider_188,overcast,full_face,Strap appears fastened,Strap appears fastened,25.04,synthetic_prototype_benchmark
+SC-1126,rider_188,daylight,full_face,Strap appears fastened,Strap appears fastened,23.16,synthetic_prototype_benchmark
+SC-1127,rider_188,daylight,half_shell,Verification uncertain,Verification uncertain,21.94,synthetic_prototype_benchmark
+SC-1128,rider_188,daylight,full_face,Strap appears fastened,Strap appears fastened,31.12,synthetic_prototype_benchmark
+SC-1129,rider_189,indoor,open_face,Verification uncertain,Verification uncertain,26.07,synthetic_prototype_benchmark
+SC-1130,rider_189,overcast,full_face,Strap appears fastened,Strap appears fastened,28.37,synthetic_prototype_benchmark
+SC-1131,rider_189,overcast,open_face,Strap appears fastened,Strap appears unfastened,19.29,synthetic_prototype_benchmark
+SC-1132,rider_189,overcast,full_face,Strap appears unfastened,Strap appears unfastened,25.58,synthetic_prototype_benchmark
+SC-1133,rider_189,daylight,half_shell,Strap appears fastened,Strap appears fastened,24.68,synthetic_prototype_benchmark
+SC-1134,rider_189,daylight,full_face,Strap not visible,Strap not visible,33.31,synthetic_prototype_benchmark
+SC-1135,rider_190,overcast,half_shell,Strap appears fastened,Strap appears fastened,29.64,synthetic_prototype_benchmark
+SC-1136,rider_190,low_light,full_face,Strap appears fastened,Strap appears fastened,19.47,synthetic_prototype_benchmark
+SC-1137,rider_190,daylight,full_face,Verification uncertain,Verification uncertain,25.94,synthetic_prototype_benchmark
+SC-1138,rider_190,low_light,full_face,Strap appears unfastened,Strap appears unfastened,27.17,synthetic_prototype_benchmark
+SC-1139,rider_190,overcast,full_face,Strap appears fastened,Strap appears fastened,26.73,synthetic_prototype_benchmark
+SC-1140,rider_190,daylight,full_face,Strap not visible,Strap not visible,29.83,synthetic_prototype_benchmark
+SC-1141,rider_191,low_light,full_face,Verification uncertain,Verification uncertain,26.54,synthetic_prototype_benchmark
+SC-1142,rider_191,overcast,full_face,Strap appears fastened,Strap appears fastened,17.82,synthetic_prototype_benchmark
+SC-1143,rider_191,daylight,open_face,Strap appears fastened,Strap appears fastened,30.01,synthetic_prototype_benchmark
+SC-1144,rider_191,daylight,full_face,Strap appears fastened,Strap appears unfastened,27.84,synthetic_prototype_benchmark
+SC-1145,rider_191,overcast,full_face,Strap not visible,Strap not visible,19.97,synthetic_prototype_benchmark
+SC-1146,rider_191,daylight,full_face,Strap appears fastened,Strap appears unfastened,31.74,synthetic_prototype_benchmark
+SC-1147,rider_192,daylight,open_face,Strap appears fastened,Strap appears fastened,23.2,synthetic_prototype_benchmark
+SC-1148,rider_192,overcast,full_face,Verification uncertain,Verification uncertain,24.47,synthetic_prototype_benchmark
+SC-1149,rider_192,indoor,open_face,Strap appears unfastened,Strap appears unfastened,35.16,synthetic_prototype_benchmark
+SC-1150,rider_192,low_light,open_face,Strap appears fastened,Verification uncertain,25.53,synthetic_prototype_benchmark
+SC-1151,rider_192,low_light,open_face,Strap appears fastened,Strap appears fastened,20.26,synthetic_prototype_benchmark
+SC-1152,rider_192,daylight,half_shell,Strap not visible,Strap not visible,18.17,synthetic_prototype_benchmark
+SC-1153,rider_193,low_light,open_face,Strap not visible,Strap not visible,26.41,synthetic_prototype_benchmark
+SC-1154,rider_193,daylight,full_face,Strap appears fastened,Strap appears fastened,21.7,synthetic_prototype_benchmark
+SC-1155,rider_193,daylight,open_face,Strap appears fastened,Strap appears fastened,21.53,synthetic_prototype_benchmark
+SC-1156,rider_193,daylight,half_shell,Strap not visible,Verification uncertain,27.13,synthetic_prototype_benchmark
+SC-1157,rider_193,daylight,full_face,Strap appears unfastened,Strap appears unfastened,23.96,synthetic_prototype_benchmark
+SC-1158,rider_193,daylight,open_face,Verification uncertain,Verification uncertain,21.57,synthetic_prototype_benchmark
+SC-1159,rider_194,daylight,full_face,Strap appears fastened,Strap appears fastened,27.56,synthetic_prototype_benchmark
+SC-1160,rider_194,daylight,full_face,Strap appears fastened,Strap appears fastened,23.22,synthetic_prototype_benchmark
+SC-1161,rider_194,indoor,open_face,Strap not visible,Strap not visible,27.05,synthetic_prototype_benchmark
+SC-1162,rider_194,overcast,full_face,Strap appears unfastened,Strap appears unfastened,24.35,synthetic_prototype_benchmark
+SC-1163,rider_194,overcast,full_face,Verification uncertain,Strap not visible,22.54,synthetic_prototype_benchmark
+SC-1164,rider_194,daylight,full_face,Verification uncertain,Verification uncertain,17.4,synthetic_prototype_benchmark
+SC-1165,rider_195,daylight,open_face,Strap appears fastened,Strap appears fastened,34.36,synthetic_prototype_benchmark
+SC-1166,rider_195,low_light,open_face,Strap appears unfastened,Verification uncertain,27.56,synthetic_prototype_benchmark
+SC-1167,rider_195,indoor,open_face,Strap not visible,Strap not visible,23.13,synthetic_prototype_benchmark
+SC-1168,rider_195,low_light,half_shell,Verification uncertain,Verification uncertain,32.42,synthetic_prototype_benchmark
+SC-1169,rider_195,daylight,open_face,Strap appears unfastened,Strap appears unfastened,24.78,synthetic_prototype_benchmark
+SC-1170,rider_195,overcast,full_face,Strap appears fastened,Strap appears fastened,27.18,synthetic_prototype_benchmark
+SC-1171,rider_196,indoor,open_face,Strap not visible,Strap not visible,26.28,synthetic_prototype_benchmark
+SC-1172,rider_196,low_light,full_face,Strap appears fastened,Strap appears fastened,20.49,synthetic_prototype_benchmark
+SC-1173,rider_196,indoor,full_face,Strap appears unfastened,Strap appears unfastened,18.65,synthetic_prototype_benchmark
+SC-1174,rider_196,low_light,open_face,Strap appears unfastened,Strap appears unfastened,24.87,synthetic_prototype_benchmark
+SC-1175,rider_196,indoor,open_face,Strap not visible,Strap not visible,24.95,synthetic_prototype_benchmark
+SC-1176,rider_196,daylight,full_face,Strap appears unfastened,Strap appears unfastened,27.32,synthetic_prototype_benchmark
+SC-1177,rider_197,indoor,full_face,Verification uncertain,Verification uncertain,21.31,synthetic_prototype_benchmark
+SC-1178,rider_197,indoor,full_face,Strap appears fastened,Strap appears fastened,31.51,synthetic_prototype_benchmark
+SC-1179,rider_197,low_light,half_shell,Strap not visible,Strap not visible,26.53,synthetic_prototype_benchmark
+SC-1180,rider_197,daylight,open_face,Verification uncertain,Verification uncertain,31.01,synthetic_prototype_benchmark
+SC-1181,rider_197,indoor,half_shell,Strap appears fastened,Strap appears fastened,31.0,synthetic_prototype_benchmark
+SC-1182,rider_197,low_light,half_shell,Strap appears unfastened,Verification uncertain,26.95,synthetic_prototype_benchmark
+SC-1183,rider_198,daylight,half_shell,Strap not visible,Strap not visible,23.2,synthetic_prototype_benchmark
+SC-1184,rider_198,daylight,full_face,Strap appears unfastened,Strap appears unfastened,16.82,synthetic_prototype_benchmark
+SC-1185,rider_198,low_light,half_shell,Strap appears unfastened,Strap appears unfastened,22.6,synthetic_prototype_benchmark
+SC-1186,rider_198,overcast,half_shell,Strap appears fastened,Verification uncertain,32.14,synthetic_prototype_benchmark
+SC-1187,rider_198,overcast,full_face,Strap appears unfastened,Strap appears unfastened,34.61,synthetic_prototype_benchmark
+SC-1188,rider_198,daylight,full_face,Strap appears unfastened,Strap appears unfastened,27.62,synthetic_prototype_benchmark
+SC-1189,rider_199,overcast,full_face,Strap appears unfastened,Strap appears unfastened,27.84,synthetic_prototype_benchmark
+SC-1190,rider_199,daylight,open_face,Strap appears unfastened,Strap appears unfastened,27.79,synthetic_prototype_benchmark
+SC-1191,rider_199,daylight,open_face,Strap appears unfastened,Strap appears unfastened,33.11,synthetic_prototype_benchmark
+SC-1192,rider_199,daylight,full_face,Strap appears unfastened,Strap appears unfastened,31.95,synthetic_prototype_benchmark
+SC-1193,rider_199,overcast,full_face,Strap appears unfastened,Verification uncertain,25.7,synthetic_prototype_benchmark
+SC-1194,rider_199,overcast,full_face,Strap not visible,Strap not visible,24.54,synthetic_prototype_benchmark
+SC-1195,rider_200,low_light,open_face,Verification uncertain,Verification uncertain,25.46,synthetic_prototype_benchmark
+SC-1196,rider_200,indoor,full_face,Strap appears fastened,Strap appears fastened,14.09,synthetic_prototype_benchmark
+SC-1197,rider_200,daylight,full_face,Strap appears fastened,Strap appears fastened,16.81,synthetic_prototype_benchmark
+SC-1198,rider_200,low_light,open_face,Verification uncertain,Verification uncertain,29.5,synthetic_prototype_benchmark
+SC-1199,rider_200,low_light,open_face,Strap appears fastened,Strap appears fastened,22.79,synthetic_prototype_benchmark
+SC-1200,rider_200,low_light,half_shell,Strap not visible,Strap not visible,14.93,synthetic_prototype_benchmark

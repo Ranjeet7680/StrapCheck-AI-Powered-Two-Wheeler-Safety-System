@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+*.db
+*.sqlite3
+.pytest_cache/
+
+# Node / Frontend
+node_modules/
+dist/
+build/
+.vite/
+coverage/
+playwright-report/
+test-results/
+
+# Env & Secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# AI Weights / Datasets
+ai-engine/datasets/raw/
+ai-engine/weights/*.pt
+ai-engine/weights/*.onnx
+ai-engine/weights/*.tflite
+
+# Android
+android-app/.gradle/
+android-app/build/
+android-app/app/build/
+android-app/local.properties
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Cloned GitHub Wiki repo (managed separately via .wiki.git)
+wiki/

@@ -1,0 +1,8 @@
+day,solo_checks,pillion_checks,checks_completed,attention_required,unable_to_verify
+Mon,42,14,48,5,3
+Tue,46,18,55,6,3
+Wed,51,16,59,4,4
+Thu,49,20,61,5,3
+Fri,58,24,71,7,4
+Sat,64,31,82,8,5
+Sun,55,29,74,6,4

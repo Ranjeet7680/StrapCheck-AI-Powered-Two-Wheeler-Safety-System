@@ -1,0 +1,38 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{hyperref}
+
+\title{StrapCheck AI: Dual-Stage Computer Vision and ESP32 Sensor Fusion for Pre-Ride Two-Wheeler Helmet and Chin-Strap Verification}
+\author{\IEEEauthorblockN{Ranjeet Kumar}
+\IEEEauthorblockA{StrapCheck AI Road Safety Initiative\\
+Email: contact@strapcheck.demo}}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Conventional helmet detection systems verify helmet shell presence while ignoring whether the chin strap is fastened or whether a pillion passenger is protected. This paper introduces \textbf{StrapCheck AI}, a preventive pre-ride verification platform combining YOLOv8n head and chin-strap region-of-interest (ROI) localization, an asymmetric-loss MobileNetV3 chin-strap classifier, optional passive ESP32 BLE buckle/tension/IMU telemetry, and consent-first emergency SOS workflows. By routing ambiguous and low-light frames to an explicit \textit{Verification uncertain} class and penalizing unfastened False Acceptance ($2.8\times$), the prototype benchmark ($N=1{,}200$) reduces unfastened False Acceptance Rate (FAR) to $1.84\%$ with $98.65\%$ precision and $24.64\,\text{ms}$ mean inference latency.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Two-wheeler safety, chin-strap verification, YOLO, asymmetric loss, ESP32 BLE, edge privacy.
+\end{IEEEkeywords}
+
+\section{Introduction}
+Helmet effectiveness drops sharply when the chin strap remains unbuckled or loose, permitting rotational detachment upon braking or impact. StrapCheck AI shifts safety verification to a supportive pre-ride check completed prior to departure, covering both rider and pillion passenger.
+
+\section{Methodology}
+\subsection{Dual-Stage Vision Pipeline}
+Stage~1 localizes rider and passenger head regions alongside the sub-mental \texttt{chin\_strap\_roi} using YOLOv8n, split strictly by \texttt{rider\_group\_id}. Stage~2 classifies the cropped ROI across four states: \textit{Strap appears fastened}, \textit{Strap appears unfastened}, \textit{Strap not visible}, and \textit{Verification uncertain}, trained with asymmetric class weights $\mathbf{w} = [1.0, 2.8, 1.5, 1.3]$ to minimize hazardous False Acceptance.
+
+\subsection{Passive ESP32 Sensor Fusion}
+An optional ESP32 module pairs an A3144 Hall-effect buckle sensor, FSR402 tension pad, and MPU6050 IMU over BLE GATT without touching vehicle ignition or braking systems.
+
+\section{Prototype Evaluation}
+On a controlled 1,200-sample prototype benchmark (synthetic validation prior to real-world road trials), the safety-weighted classifier achieves $98.65\%$ fastened precision, $83.11\%$ recall, $0.9022$ F1, and $1.84\%$ unfastened FAR at $24.64\,\text{ms}$ mean latency.
+
+\section{Conclusion}
+StrapCheck AI establishes a practical, privacy-preserving architecture for pre-ride helmet and chin-strap verification, combining explicit uncertainty handling, manual two-finger inspection guidance, and passive IoT corroboration.
+\end{document}
