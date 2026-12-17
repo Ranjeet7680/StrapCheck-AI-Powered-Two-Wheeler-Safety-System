@@ -321,6 +321,18 @@ python scripts/render_additional_visuals.py
 
 ---
 
+## 2-Minute Cinematic Product Demo Video
+
+![StrapCheck AI Video Thumbnail](video-production/output/StrapCheck_AI_Thumbnail.png)
+
+StrapCheck AI includes an autonomous **Remotion + Playwright + Edge-TTS + FFmpeg** video production module ([`video-production/`](video-production/README.md)) that captures the running app, generates timed English narration (`Voiceover.mp3`) and synchronized captions (`Subtitles.srt`), and renders Full HD `1080p @ 30fps` videos:
+
+- **120s Full Demo Video (`StrapCheck_AI_Demo_1080p.mp4`)** — Available in [GitHub Releases (`v1.1.0`)](https://github.com/Ranjeet7680/StrapCheck-AI-Powered-Two-Wheeler-Safety-System/releases/tag/v1.1.0)
+- **30s Highlight Trailer (`StrapCheck_AI_Trailer_30sec.mp4`)** — Available in [GitHub Releases (`v1.1.0`)](https://github.com/Ranjeet7680/StrapCheck-AI-Powered-Two-Wheeler-Safety-System/releases/tag/v1.1.0)
+- **Editable Source & Render Guide:** [`video-production/README.md`](video-production/README.md) & [`docs/DEMO_VIDEO_SCRIPT.md`](docs/DEMO_VIDEO_SCRIPT.md)
+
+---
+
 ## Additional Documentation
 
 - [2-Minute Demo Video Script & 16:9 Storyboard](docs/DEMO_VIDEO_SCRIPT.md) *(OBS Studio + CapCut production guide & voice-over)*

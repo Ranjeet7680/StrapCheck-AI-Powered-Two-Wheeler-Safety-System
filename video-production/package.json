@@ -1,0 +1,26 @@
+{
+  "name": "strapcheck-video-production",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Remotion + Playwright + FFmpeg cinematic product demo video pipeline for StrapCheck AI",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render:demo": "remotion render src/index.ts StrapCheckDemo output/StrapCheck_AI_Demo_1080p.mp4 --codec=h264 --crf=18",
+    "render:trailer": "remotion render src/index.ts StrapCheckTrailer output/StrapCheck_AI_Trailer_30sec.mp4 --codec=h264 --crf=18",
+    "render:thumb": "remotion still src/index.ts StrapCheckThumbnail output/StrapCheck_AI_Thumbnail.png --frame=0"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.240",
+    "@remotion/media-utils": "^4.0.240",
+    "framer-motion": "^11.15.0",
+    "lucide-react": "^0.469.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.240"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.11",
+    "@types/react-dom": "^18.3.1",
+    "typescript": "^5.6.2"
+  }
+}

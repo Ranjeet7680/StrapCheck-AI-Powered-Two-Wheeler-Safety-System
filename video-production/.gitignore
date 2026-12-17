@@ -1,0 +1,9 @@
+node_modules/
+.remotion/
+recordings/
+public/recordings/
+audio/
+public/audio/
+output/*.mp4
+output/*.mp3
+output/inspect_frames/
